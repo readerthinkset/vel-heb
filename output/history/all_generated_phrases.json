@@ -28335,7 +28335,28 @@
       "transliteration": "Ta'ase bechol zot, yesh lecha et ze",
       "category": "Courage",
       "generated_at": "2026-11-28T18:55:06.291013"
+    },
+    {
+      "english": "I’m sorry, I really mean it.",
+      "hebrew": "סליחה, אני באמת מתכוון לזה.",
+      "transliteration": "Slicha, ani be'emet metkavein leze",
+      "category": "Kindness",
+      "generated_at": "2026-11-28T22:51:34.553336"
+    },
+    {
+      "english": "That was kind of you, seriously.",
+      "hebrew": "איזה כיף מצידך, באמת.",
+      "transliteration": "Eize kif mitzidecha, be'emet",
+      "category": "Kindness",
+      "generated_at": "2026-11-28T22:51:34.553349"
+    },
+    {
+      "english": "Do you want help with that?",
+      "hebrew": "את רוצה עזרה עם זה?",
+      "transliteration": "At rotsa/rotza ezra im ze?",
+      "category": "Kindness",
+      "generated_at": "2026-11-28T22:51:34.553350"
     }
   ],
-  "last_updated": "2026-11-28T18:55:06.291015"
+  "last_updated": "2026-11-28T22:51:34.553352"
 }
