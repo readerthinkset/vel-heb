@@ -28314,7 +28314,28 @@
       "transliteration": "Ha-ketsav hazeh pashut margish me'ulE ha-yom",
       "category": "Music",
       "generated_at": "2026-11-28T14:05:22.965632"
+    },
+    {
+      "english": "Calm down, then act bravely.",
+      "hebrew": "תירגע ואז תפעל באומץ.",
+      "transliteration": "Tira'eg ve'az tefael be'ometz",
+      "category": "Courage",
+      "generated_at": "2026-11-28T18:55:06.291001"
+    },
+    {
+      "english": "Be honest, even if it’s scary.",
+      "hebrew": "תדבר בכנות, גם כשמפחיד.",
+      "transliteration": "Tadaber bechonut, gam she'mefached",
+      "category": "Courage",
+      "generated_at": "2026-11-28T18:55:06.291011"
+    },
+    {
+      "english": "Do it anyway, you’ve got this.",
+      "hebrew": "תעשה בכל זאת, יש לך את זה.",
+      "transliteration": "Ta'ase bechol zot, yesh lecha et ze",
+      "category": "Courage",
+      "generated_at": "2026-11-28T18:55:06.291013"
     }
   ],
-  "last_updated": "2026-11-28T14:05:22.965633"
+  "last_updated": "2026-11-28T18:55:06.291015"
 }
