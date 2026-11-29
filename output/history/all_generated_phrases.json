@@ -28356,7 +28356,28 @@
       "transliteration": "At rotsa/rotza ezra im ze?",
       "category": "Kindness",
       "generated_at": "2026-11-28T22:51:34.553350"
+    },
+    {
+      "english": "Hi, can I get a coffee?",
+      "hebrew": "היי, אפשר קפה בבקשה?",
+      "transliteration": "Hay, efshar kafe bevakasha?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-29T14:07:33.648562"
+    },
+    {
+      "english": "One cappuccino, please, not too sweet.",
+      "hebrew": "קפוצ’ינו אחד, בבקשה, לא מתוק מדי.",
+      "transliteration": "Kapuchino echad, bevakasha, lo matuk miday",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-29T14:07:33.648574"
+    },
+    {
+      "english": "Do you have oat milk?",
+      "hebrew": "יש לכם חלב שיבולת שועל?",
+      "transliteration": "Yesh lachem chevav shibolet shual?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-29T14:07:33.648576"
     }
   ],
-  "last_updated": "2026-11-28T22:51:34.553352"
+  "last_updated": "2026-11-29T14:07:33.648578"
 }
