@@ -28377,7 +28377,28 @@
       "transliteration": "Yesh lachem chevav shibolet shual?",
       "category": "Coffee Shop",
       "generated_at": "2026-11-29T14:07:33.648576"
+    },
+    {
+      "english": "Thank you for helping me today.",
+      "hebrew": "תודה שעזרת לי היום.",
+      "transliteration": "Toda she-azarta li hayom.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T19:14:34.630235"
+    },
+    {
+      "english": "I really appreciate your help.",
+      "hebrew": "באמת תודה על העזרה שלך.",
+      "transliteration": "Be-emet toda al ha-ezra shelcha.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T19:14:34.630247"
+    },
+    {
+      "english": "Thanks for checking on me.",
+      "hebrew": "תודה שבדקת מה איתי.",
+      "transliteration": "Toda she-bidakta ma iti.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T19:14:34.630248"
     }
   ],
-  "last_updated": "2026-11-29T14:07:33.648578"
+  "last_updated": "2026-11-29T19:14:34.630250"
 }
