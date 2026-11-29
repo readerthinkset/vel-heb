@@ -28398,7 +28398,28 @@
       "transliteration": "Toda she-bidakta ma iti.",
       "category": "Gratitude",
       "generated_at": "2026-11-29T19:14:34.630248"
+    },
+    {
+      "english": "One more try, you’ve got this.",
+      "hebrew": "עוד פעם אחת, אתה יכול.",
+      "transliteration": "Od paam achat, ata yachol",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T23:13:02.752842"
+    },
+    {
+      "english": "Two minutes, I’ll be right back.",
+      "hebrew": "שתי דקות, אני חוזר מיד.",
+      "transliteration": "Shtei dakot, ani chozer miyad",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T23:13:02.752856"
+    },
+    {
+      "english": "Three steps, and it’s done.",
+      "hebrew": "שלושה צעדים, וזה מוכן.",
+      "transliteration": "Shlosha tsadadim, veze mukan",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T23:13:02.752858"
     }
   ],
-  "last_updated": "2026-11-29T19:14:34.630250"
+  "last_updated": "2026-11-29T23:13:02.752860"
 }
