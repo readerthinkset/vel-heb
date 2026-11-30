@@ -28419,7 +28419,28 @@
       "transliteration": "Shlosha tsadadim, veze mukan",
       "category": "Numbers",
       "generated_at": "2026-11-29T23:13:02.752858"
+    },
+    {
+      "english": "Say it slowly, nice and clear.",
+      "hebrew": "תגיד את זה לאט, ברור.",
+      "transliteration": "Tagid et zeh laAt, baruur.",
+      "category": "Directions",
+      "generated_at": "2026-11-30T16:48:32.812511"
+    },
+    {
+      "english": "Try again, but smoother this time.",
+      "hebrew": "תנסה שוב, אבל יותר חלק.",
+      "transliteration": "Teheseh shuv, aval yoter heleq.",
+      "category": "Directions",
+      "generated_at": "2026-11-30T16:48:32.812522"
+    },
+    {
+      "english": "Pause for a second, then continue.",
+      "hebrew": "תעצור רגע, ואז תמשיך.",
+      "transliteration": "Teetzor rega, ve'az tamshekh.",
+      "category": "Directions",
+      "generated_at": "2026-11-30T16:48:32.812524"
     }
   ],
-  "last_updated": "2026-11-29T23:13:02.752860"
+  "last_updated": "2026-11-30T16:48:32.812528"
 }
