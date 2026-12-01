@@ -28440,7 +28440,28 @@
       "transliteration": "Teetzor rega, ve'az tamshekh.",
       "category": "Directions",
       "generated_at": "2026-11-30T16:48:32.812524"
+    },
+    {
+      "english": "I check my phone, just one minute.",
+      "hebrew": "אני בודק את הטלפון, רק דקה.",
+      "transliteration": "Ani bodek et ha-telefon, rak daka",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T00:04:11.911474"
+    },
+    {
+      "english": "I yawn again, then get up.",
+      "hebrew": "אני עוד פעם פיהק, ואז קם.",
+      "transliteration": "Ani od pa'am pihak, v'az kam",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T00:04:11.911487"
+    },
+    {
+      "english": "I wash my face, wake up properly.",
+      "hebrew": "אני שוטף פנים, מתעורר כמו שצריך.",
+      "transliteration": "Ani shotef panim, mitorer kmo sheh tzarich",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T00:04:11.911489"
     }
   ],
-  "last_updated": "2026-11-30T16:48:32.812528"
+  "last_updated": "2026-12-01T00:04:11.911491"
 }
