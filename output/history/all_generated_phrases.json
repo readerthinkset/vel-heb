@@ -28482,7 +28482,28 @@
       "transliteration": "Yesh lecha vaib memash tov.",
       "category": "Compliments",
       "generated_at": "2026-12-01T07:48:06.650344"
+    },
+    {
+      "english": "Right now, take a deep breath.",
+      "hebrew": "עכשיו, תנשום עמוק רגע.",
+      "transliteration": "Achshav, tishom emak rega.",
+      "category": "Time",
+      "generated_at": "2026-12-01T23:44:22.930713"
+    },
+    {
+      "english": "Soon, we’ll leave together.",
+      "hebrew": "עוד רגע יוצאים ביחד.",
+      "transliteration": "Od rega yotzim yachad.",
+      "category": "Time",
+      "generated_at": "2026-12-01T23:44:22.930724"
+    },
+    {
+      "english": "In five minutes, we’re good.",
+      "hebrew": "בעוד חמש דקות הכול מוכן.",
+      "transliteration": "B'od chamesh dakot hakol mukan.",
+      "category": "Time",
+      "generated_at": "2026-12-01T23:44:22.930728"
     }
   ],
-  "last_updated": "2026-12-01T07:48:06.650345"
+  "last_updated": "2026-12-01T23:44:22.930731"
 }
