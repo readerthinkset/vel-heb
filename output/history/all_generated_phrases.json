@@ -28461,7 +28461,28 @@
       "transliteration": "Ani shotef panim, mitorer kmo sheh tzarich",
       "category": "Daily Routine",
       "generated_at": "2026-12-01T00:04:11.911489"
+    },
+    {
+      "english": "You’re doing great, seriously!",
+      "hebrew": "אתה ממש עושה עבודה מצוינת.",
+      "transliteration": "Ata memash ose avoda metzuyanat.",
+      "category": "Compliments",
+      "generated_at": "2026-12-01T07:48:06.650326"
+    },
+    {
+      "english": "That was a really smart answer.",
+      "hebrew": "זו הייתה תשובה ממש חכמה.",
+      "transliteration": "Zo hayta teshuba memash chamra.",
+      "category": "Compliments",
+      "generated_at": "2026-12-01T07:48:06.650341"
+    },
+    {
+      "english": "You have such a nice vibe.",
+      "hebrew": "יש לך וייב ממש טוב.",
+      "transliteration": "Yesh lecha vaib memash tov.",
+      "category": "Compliments",
+      "generated_at": "2026-12-01T07:48:06.650344"
     }
   ],
-  "last_updated": "2026-12-01T00:04:11.911491"
+  "last_updated": "2026-12-01T07:48:06.650345"
 }
