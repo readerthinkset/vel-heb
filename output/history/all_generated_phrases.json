@@ -28503,7 +28503,28 @@
       "transliteration": "B'od chamesh dakot hakol mukan.",
       "category": "Time",
       "generated_at": "2026-12-01T23:44:22.930728"
+    },
+    {
+      "english": "When you smile, I relax instantly.",
+      "hebrew": "כשאת מחייכת, אני נרגע מיד.",
+      "transliteration": "She-atah mecha-ekhat, ani nerm-ae mid",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:58:05.435387"
+    },
+    {
+      "english": "I missed you more than I said.",
+      "hebrew": "התגעגעתי אלייך יותר ממה שאמרתי.",
+      "transliteration": "Hit-gaa-gee-a-ti eleyich yoter mi-ma she-a-marti",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:58:05.435399"
+    },
+    {
+      "english": "Come here, let me hold you.",
+      "hebrew": "תבואי לפה, אני רוצה לחבק אותך.",
+      "transliteration": "Ta-vo-i le-fa, ani ro-tshe le-havek otach",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:58:05.435401"
     }
   ],
-  "last_updated": "2026-12-01T23:44:22.930731"
+  "last_updated": "2026-12-02T08:58:05.435403"
 }
