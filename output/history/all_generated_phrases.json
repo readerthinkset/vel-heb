@@ -28587,7 +28587,28 @@
       "transliteration": "Samchti meod lehakir otcha!",
       "category": "Introductions",
       "generated_at": "2026-12-03T13:20:46.134783"
+    },
+    {
+      "english": "I calm down, even if it’s messy.",
+      "hebrew": "אני נרגע, גם אם זה לא מסודר.",
+      "transliteration": "Ani nirtéa, gam im ze lo mesudar.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T20:00:31.888541"
+    },
+    {
+      "english": "Let it go for a moment, please.",
+      "hebrew": "תן לזה לעבור רגע, בבקשה.",
+      "transliteration": "Ten laze laavor rega, bevakashah.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T20:00:31.888555"
+    },
+    {
+      "english": "I’m here, and everything is okay.",
+      "hebrew": "אני פה, והכול בסדר.",
+      "transliteration": "Ani po, veha-kol beseder.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T20:00:31.888557"
     }
   ],
-  "last_updated": "2026-12-03T13:20:46.134785"
+  "last_updated": "2026-12-03T20:00:31.888558"
 }
