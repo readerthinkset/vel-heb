@@ -28566,7 +28566,28 @@
       "transliteration": "Nir'eh li she-havanti akhshav.",
       "category": "Common Expressions",
       "generated_at": "2026-12-03T04:51:24.245670"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "hebrew": "היי, מה קורה היום?",
+      "transliteration": "Hay, ma kore hayom?",
+      "category": "Introductions",
+      "generated_at": "2026-12-03T13:20:46.134769"
+    },
+    {
+      "english": "Good morning, are you okay?",
+      "hebrew": "בוקר טוב, הכול בסדר?",
+      "transliteration": "Boker tov, hakol beseder?",
+      "category": "Introductions",
+      "generated_at": "2026-12-03T13:20:46.134782"
+    },
+    {
+      "english": "Nice to meet you, really!",
+      "hebrew": "שמחתי מאוד להכיר אותך!",
+      "transliteration": "Samchti meod lehakir otcha!",
+      "category": "Introductions",
+      "generated_at": "2026-12-03T13:20:46.134783"
     }
   ],
-  "last_updated": "2026-12-03T04:51:24.245672"
+  "last_updated": "2026-12-03T13:20:46.134785"
 }
