@@ -28629,7 +28629,28 @@
       "transliteration": "Anachnu shomrim echad et ha-sheni im raglayim al ha-karka.",
       "category": "Friendship",
       "generated_at": "2026-12-04T05:53:00.894221"
+    },
+    {
+      "english": "I’m excited, I can’t wait.",
+      "hebrew": "אני ממש מתרגש, אני לא מחכה.",
+      "transliteration": "Ani me’od mitragesh, ani lo mechakе.",
+      "category": "Feelings",
+      "generated_at": "2026-12-04T19:43:38.638302"
+    },
+    {
+      "english": "I feel uneasy, something’s off.",
+      "hebrew": "אני מרגיש לא נוח, כאילו משהו לא בסדר.",
+      "transliteration": "Ani margish lo niach, ke’ilu moshehu lo beseder.",
+      "category": "Feelings",
+      "generated_at": "2026-12-04T19:43:38.638316"
+    },
+    {
+      "english": "I feel relieved, it’s over now.",
+      "hebrew": "אני נושם לרווחה, זה נגמר.",
+      "transliteration": "Ani noshem lerivcha, ze nigmar.",
+      "category": "Feelings",
+      "generated_at": "2026-12-04T19:43:38.638317"
     }
   ],
-  "last_updated": "2026-12-04T05:53:00.894223"
+  "last_updated": "2026-12-04T19:43:38.638318"
 }
