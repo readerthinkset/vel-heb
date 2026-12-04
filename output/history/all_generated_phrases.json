@@ -28608,7 +28608,28 @@
       "transliteration": "Ani po, veha-kol beseder.",
       "category": "Inner Peace",
       "generated_at": "2026-12-03T20:00:31.888557"
+    },
+    {
+      "english": "I feel better when you’re around.",
+      "hebrew": "אני מרגיש",
+      "transliteration": "Ani mרגish/ה yoter tov kshe-at/ta bivsivah.",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T05:53:00.894198"
+    },
+    {
+      "english": "I can always count on you.",
+      "hebrew": "אני תמיד יכול",
+      "transliteration": "Ani tamid yachol/ah lesmoch alecha/aleich.",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T05:53:00.894219"
+    },
+    {
+      "english": "We keep each other grounded.",
+      "hebrew": "אנחנו שומרים אחד את השני עם רגליים על הקרקע.",
+      "transliteration": "Anachnu shomrim echad et ha-sheni im raglayim al ha-karka.",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T05:53:00.894221"
     }
   ],
-  "last_updated": "2026-12-03T20:00:31.888558"
+  "last_updated": "2026-12-04T05:53:00.894223"
 }
