@@ -28692,7 +28692,28 @@
       "transliteration": "Ani lo meḥazik et ze negdekha.",
       "category": "Forgiveness",
       "generated_at": "2026-12-05T14:13:36.036520"
+    },
+    {
+      "english": "Please pass me the fork.",
+      "hebrew": "אפשר להעביר לי את המזלג?",
+      "transliteration": "Efshar leha-avir li et ha-mezalag",
+      "category": "Food",
+      "generated_at": "2026-12-05T19:15:03.892218"
+    },
+    {
+      "english": "Can I have water, please?",
+      "hebrew": "אפשר מים, בבקשה?",
+      "transliteration": "Efshar mayim, be-vakasha",
+      "category": "Food",
+      "generated_at": "2026-12-05T19:15:03.892231"
+    },
+    {
+      "english": "This soup tastes amazing.",
+      "hebrew": "המרק הזה טעים ממש.",
+      "transliteration": "Ha-merak ha-zeh taim me-mach",
+      "category": "Food",
+      "generated_at": "2026-12-05T19:15:03.892232"
     }
   ],
-  "last_updated": "2026-12-05T14:13:36.036522"
+  "last_updated": "2026-12-05T19:15:03.892234"
 }
