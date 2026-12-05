@@ -28713,7 +28713,28 @@
       "transliteration": "Ha-merak ha-zeh taim me-mach",
       "category": "Food",
       "generated_at": "2026-12-05T19:15:03.892232"
+    },
+    {
+      "english": "Step in, we’ll talk soon.",
+      "hebrew": "בואו להיכנס, נדבר כבר בקרוב.",
+      "transliteration": "Bavu leha'nikns, n'daber kvar ba'krov",
+      "category": "Culture",
+      "generated_at": "2026-12-05T23:19:24.906830"
+    },
+    {
+      "english": "Make yourself comfortable, have a seat.",
+      "hebrew": "תתיישב בנחת, יהיה לך נעים.",
+      "transliteration": "Titiyashev benachet, yih'ye lekha na'im",
+      "category": "Culture",
+      "generated_at": "2026-12-05T23:19:24.906845"
+    },
+    {
+      "english": "Try it, it’s really delicious.",
+      "hebrew": "תטעמו, זה ממש טעים.",
+      "transliteration": "Tit'emu, ze memash ta'im",
+      "category": "Culture",
+      "generated_at": "2026-12-05T23:19:24.906849"
     }
   ],
-  "last_updated": "2026-12-05T19:15:03.892234"
+  "last_updated": "2026-12-05T23:19:24.906851"
 }
