@@ -28671,7 +28671,28 @@
       "transliteration": "אבא, בוא רֶגַע.",
       "category": "Family",
       "generated_at": "2026-12-04T23:58:45.310216"
+    },
+    {
+      "english": "I forgive you, and move forward.",
+      "hebrew": "אני סולח לך, וממשיך הלאה.",
+      "transliteration": "Ani soleach lekha, u-mechziḥ hale'a.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T14:13:36.036509"
+    },
+    {
+      "english": "Let’s leave it behind, today.",
+      "hebrew": "בוא נשאיר את זה מאחור, היום.",
+      "transliteration": "Beva nașeir et ze me'achor, hayom.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T14:13:36.036518"
+    },
+    {
+      "english": "I’m not holding it against you.",
+      "hebrew": "אני לא מחזיק את זה נגדך.",
+      "transliteration": "Ani lo meḥazik et ze negdekha.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T14:13:36.036520"
     }
   ],
-  "last_updated": "2026-12-04T23:58:45.310218"
+  "last_updated": "2026-12-05T14:13:36.036522"
 }
