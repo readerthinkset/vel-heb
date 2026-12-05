@@ -28650,7 +28650,28 @@
       "transliteration": "Ani noshem lerivcha, ze nigmar.",
       "category": "Feelings",
       "generated_at": "2026-12-04T19:43:38.638317"
+    },
+    {
+      "english": "Hi, family, how are you?",
+      "hebrew": "היי משפחה, מה שלומכם?",
+      "transliteration": "היי מִשְפָּחָה, מַה שְלומְכֶם?",
+      "category": "Family",
+      "generated_at": "2026-12-04T23:58:45.310203"
+    },
+    {
+      "english": "I missed you so much, mom.",
+      "hebrew": "התגעגעתי אלייך כל כך, אמא.",
+      "transliteration": "הִתְגַּעַגַעְתִּי אֵלַיִיךְ כָּל כָּךְ, אִמָּא.",
+      "category": "Family",
+      "generated_at": "2026-12-04T23:58:45.310214"
+    },
+    {
+      "english": "Dad, come here for a minute.",
+      "hebrew": "אבא, בוא רגע.",
+      "transliteration": "אבא, בוא רֶגַע.",
+      "category": "Family",
+      "generated_at": "2026-12-04T23:58:45.310216"
     }
   ],
-  "last_updated": "2026-12-04T19:43:38.638318"
+  "last_updated": "2026-12-04T23:58:45.310218"
 }
