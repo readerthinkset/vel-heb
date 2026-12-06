@@ -28755,7 +28755,28 @@
       "transliteration": "Yesh ruakh kla shemekareret.",
       "category": "Weather",
       "generated_at": "2026-12-06T14:20:26.349267"
+    },
+    {
+      "english": "Can we sync for ten minutes?",
+      "hebrew": "אפשר לקבוע סנכרון לעשר דקות?",
+      "transliteration": "Efsher lekabea s'inchron le-eser dakot?",
+      "category": "Work",
+      "generated_at": "2026-12-06T19:16:29.722854"
+    },
+    {
+      "english": "Send me your updated status.",
+      "hebrew": "תשלח לי עדכון מצב.",
+      "transliteration": "Tishlach li edkun mo dlezav.",
+      "category": "Work",
+      "generated_at": "2026-12-06T19:16:29.722869"
+    },
+    {
+      "english": "I’ll take care of the call.",
+      "hebrew": "אני אדאג לשיחה הזאת.",
+      "transliteration": "Ani ad'ag l'shiecha hazot.",
+      "category": "Work",
+      "generated_at": "2026-12-06T19:16:29.722870"
     }
   ],
-  "last_updated": "2026-12-06T14:20:26.349268"
+  "last_updated": "2026-12-06T19:16:29.722872"
 }
