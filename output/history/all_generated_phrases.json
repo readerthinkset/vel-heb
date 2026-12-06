@@ -28734,7 +28734,28 @@
       "transliteration": "Tit'emu, ze memash ta'im",
       "category": "Culture",
       "generated_at": "2026-12-05T23:19:24.906849"
+    },
+    {
+      "english": "The clouds are rolling in fast.",
+      "hebrew": "העננים נכנסים מהר.",
+      "transliteration": "HaAnanim nichnasim meher.",
+      "category": "Weather",
+      "generated_at": "2026-12-06T14:20:26.349252"
+    },
+    {
+      "english": "It’s sunny now, clouds can’t last.",
+      "hebrew": "עכשיו שמש, העננים לא מחזיקים.",
+      "transliteration": "Akhshav shemesh, haAnanim lo mekhazikim.",
+      "category": "Weather",
+      "generated_at": "2026-12-06T14:20:26.349265"
+    },
+    {
+      "english": "A light breeze keeps cooling you.",
+      "hebrew": "יש רוח קלה שמקררת.",
+      "transliteration": "Yesh ruakh kla shemekareret.",
+      "category": "Weather",
+      "generated_at": "2026-12-06T14:20:26.349267"
     }
   ],
-  "last_updated": "2026-12-05T23:19:24.906851"
+  "last_updated": "2026-12-06T14:20:26.349268"
 }
