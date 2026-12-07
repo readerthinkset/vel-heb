@@ -28797,7 +28797,28 @@
       "transliteration": "Gal matok nichnas elei, achshav.",
       "category": "Joy",
       "generated_at": "2026-12-06T23:27:34.041887"
+    },
+    {
+      "english": "How much for these shoes?",
+      "hebrew": "כמה אלה עולים?",
+      "transliteration": "Kama eleh o'lim?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T16:52:44.646740"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "hebrew": "יש לכם את זה במלאי?",
+      "transliteration": "Yesh lachem et ze bemali?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T16:52:44.646752"
+    },
+    {
+      "english": "Is there a discount today?",
+      "hebrew": "יש היום מבצע?",
+      "transliteration": "Yesh hayom mivtsa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T16:52:44.646754"
     }
   ],
-  "last_updated": "2026-12-06T23:27:34.041888"
+  "last_updated": "2026-12-07T16:52:44.646756"
 }
