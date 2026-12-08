@@ -28860,7 +28860,28 @@
       "transliteration": "Tashroit, axar ze yistader",
       "category": "Wisdom",
       "generated_at": "2026-12-08T05:44:00.705249"
+    },
+    {
+      "english": "I’m glad you’re here, really.",
+      "hebrew": "איזה כיף שאת",
+      "transliteration": "Eizeh kef sat/ta po, be-emet.",
+      "category": "Relationships",
+      "generated_at": "2026-12-08T16:34:22.893114"
+    },
+    {
+      "english": "I trust you, even when it’s hard.",
+      "hebrew": "אני סומך",
+      "transliteration": "Ani somech/et alekh, gam shekash(e).",
+      "category": "Relationships",
+      "generated_at": "2026-12-08T16:34:22.893129"
+    },
+    {
+      "english": "Let’s talk, I’ll listen.",
+      "hebrew": "בוא",
+      "transliteration": "Bo/yi nedaber, ani meקשיב/a.",
+      "category": "Relationships",
+      "generated_at": "2026-12-08T16:34:22.893131"
     }
   ],
-  "last_updated": "2026-12-08T05:44:00.705251"
+  "last_updated": "2026-12-08T16:34:22.893132"
 }
