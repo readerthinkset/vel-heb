@@ -28818,7 +28818,28 @@
       "transliteration": "Yesh hayom mivtsa?",
       "category": "Shopping",
       "generated_at": "2026-12-07T16:52:44.646754"
+    },
+    {
+      "english": "What do you have as a special today?",
+      "hebrew": "מה יש היום בתור מנה מיוחדת?",
+      "transliteration": "Ma yesh hayom be-tor mana meyukhelet?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T00:31:31.952666"
+    },
+    {
+      "english": "Do you have options without dairy?",
+      "hebrew": "יש משהו בלי מוצרי חלב?",
+      "transliteration": "Yesh mashehu bli motzarei halav?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T00:31:31.952682"
+    },
+    {
+      "english": "How spicy is the salsa?",
+      "hebrew": "כמה היא חריפה הסלסה?",
+      "transliteration": "Kama hi harifa ha-salsa?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T00:31:31.952683"
     }
   ],
-  "last_updated": "2026-12-07T16:52:44.646756"
+  "last_updated": "2026-12-08T00:31:31.952685"
 }
