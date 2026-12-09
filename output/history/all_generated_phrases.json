@@ -28902,7 +28902,28 @@
       "transliteration": "Teshachrer et zeh, ve-tinshom.",
       "category": "Positive Life",
       "generated_at": "2026-12-08T22:23:15.615241"
+    },
+    {
+      "english": "Help, I think I’m having an allergic reaction.",
+      "hebrew": "עזרה, אני חושב שיש לי תגובה אלרגית.",
+      "transliteration": "Ezra, ani choshév yesh li teguva alérgít.",
+      "category": "Emergency",
+      "generated_at": "2026-12-09T02:45:29.193180"
+    },
+    {
+      "english": "I’m choking, please stay calm.",
+      "hebrew": "אני נחנק, בבקשה תישאר רגוע.",
+      "transliteration": "Ani nechánek, bevakash taishár reguá.",
+      "category": "Emergency",
+      "generated_at": "2026-12-09T02:45:29.193192"
+    },
+    {
+      "english": "There’s smoke, something is burning nearby.",
+      "hebrew": "יש עשן, משהו בוער בקרבת מקום.",
+      "transliteration": "Yesh ashan, mashehu boer bikerévet makom.",
+      "category": "Emergency",
+      "generated_at": "2026-12-09T02:45:29.193195"
     }
   ],
-  "last_updated": "2026-12-08T22:23:15.615243"
+  "last_updated": "2026-12-09T02:45:29.193197"
 }
