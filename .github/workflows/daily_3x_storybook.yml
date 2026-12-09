@@ -153,7 +153,7 @@ jobs:
         run: python validate.py
 
       - name: Publish to all platforms
-        run: python upload_all_platforms.py --platforms youtube --require youtube
+        run: python upload_all_platforms.py --platforms facebook,instagram,youtube,vk,telegram,twitter,threads,tiktok --require youtube
 
       - name: Upload video artifact
         uses: actions/upload-artifact@v4
