@@ -28923,7 +28923,28 @@
       "transliteration": "Yesh ashan, mashehu boer bikerévet makom.",
       "category": "Emergency",
       "generated_at": "2026-12-09T02:45:29.193195"
+    },
+    {
+      "english": "I'd like an espresso, please.",
+      "hebrew": "אני רוצה אספרסו, בבקשה.",
+      "transliteration": "Ani rotzeh espresso, bevakasha.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-09T18:50:59.335318"
+    },
+    {
+      "english": "Can I get a latte to go?",
+      "hebrew": "אפשר לאטה לקחת, בבקשה?",
+      "transliteration": "Efsher la’ata lekachat, bevakasha?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-09T18:50:59.335333"
+    },
+    {
+      "english": "What kind of coffee do you recommend?",
+      "hebrew": "איזה קפה אתה ממליץ?",
+      "transliteration": "Eizeh kafe ata memlitz?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-09T18:50:59.335334"
     }
   ],
-  "last_updated": "2026-12-09T02:45:29.193197"
+  "last_updated": "2026-12-09T18:50:59.335336"
 }
