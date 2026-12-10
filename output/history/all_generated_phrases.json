@@ -28944,7 +28944,28 @@
       "transliteration": "Eizeh kafe ata memlitz?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-09T18:50:59.335334"
+    },
+    {
+      "english": "Hi, let’s practice Hebrew together, okay?",
+      "hebrew": "היי, בואו נתרגל עברית יחד, בסדר?",
+      "transliteration": "Hai, bau neteragel ivrit yad, beseder?",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T01:29:34.665193"
+    },
+    {
+      "english": "Ready? Take a breath, and go.",
+      "hebrew": "מוכן? תנשום רגע, ותמשיך.",
+      "transliteration": "Mukan? T'nishom rega, utehmas",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T01:29:34.665206"
+    },
+    {
+      "english": "Let’s start easy, no rush.",
+      "hebrew": "יאללה, נתחיל בקלות, בלי לחץ.",
+      "transliteration": "Yalla, natchil b'kalut, bli lachatz.",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T01:29:34.665207"
     }
   ],
-  "last_updated": "2026-12-09T18:50:59.335336"
+  "last_updated": "2026-12-10T01:29:34.665209"
 }
