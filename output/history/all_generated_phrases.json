@@ -29049,7 +29049,28 @@
       "transliteration": "Eifo konim kartis?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-11T08:35:48.828687"
+    },
+    {
+      "english": "I check my balance before buying",
+      "hebrew": "אני בודק את היתרה לפני שקונה",
+      "transliteration": "Ani bodedk et ye'tra lifney she-kone",
+      "category": "Finance",
+      "generated_at": "2026-12-11T21:53:42.765211"
+    },
+    {
+      "english": "I pay bills on time, no stress",
+      "hebrew": "אני משלם חשבונות בזמן, בלי לחץ",
+      "transliteration": "Ani mesalem khevbonot bizman, bli lachats",
+      "category": "Finance",
+      "generated_at": "2026-12-11T21:53:42.765222"
+    },
+    {
+      "english": "I keep some cash for emergencies",
+      "hebrew": "אני שומר קצת כסף למקרי חירום",
+      "transliteration": "Ani shomer ktzat keseף limkri chiryum",
+      "category": "Finance",
+      "generated_at": "2026-12-11T21:53:42.765224"
     }
   ],
-  "last_updated": "2026-12-11T08:35:48.828689"
+  "last_updated": "2026-12-11T21:53:42.765227"
 }
