@@ -29007,7 +29007,28 @@
       "transliteration": "Me'ula, akshav tansa/si ktsat yoter laat",
       "category": "Success",
       "generated_at": "2026-12-10T20:46:50.710077"
+    },
+    {
+      "english": "Take out your pencil, please.",
+      "hebrew": "תוציאו בבקשה עיפרון.",
+      "transliteration": "Totsi-u bevakasha iparon",
+      "category": "School",
+      "generated_at": "2026-12-11T04:23:39.093849"
+    },
+    {
+      "english": "Listen carefully, this is important.",
+      "hebrew": "תקשיבו טוב, זה חשוב.",
+      "transliteration": "Teקשivu tov, ze xavuv",
+      "category": "School",
+      "generated_at": "2026-12-11T04:23:39.093863"
+    },
+    {
+      "english": "Time's up, stop writing.",
+      "hebrew": "נגמר הזמן, תפסיקו לכתוב.",
+      "transliteration": "Nigmar ha-zman, tifsi-ku likhtov",
+      "category": "School",
+      "generated_at": "2026-12-11T04:23:39.093864"
     }
   ],
-  "last_updated": "2026-12-10T20:46:50.710079"
+  "last_updated": "2026-12-11T04:23:39.093865"
 }
