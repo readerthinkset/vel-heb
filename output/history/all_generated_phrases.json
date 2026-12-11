@@ -29028,7 +29028,28 @@
       "transliteration": "Nigmar ha-zman, tifsi-ku likhtov",
       "category": "School",
       "generated_at": "2026-12-11T04:23:39.093864"
+    },
+    {
+      "english": "Hi, how's it going today?",
+      "hebrew": "היי, מה נשמע היום?",
+      "transliteration": "Hיי, ma nishma hayom?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T08:35:48.828668"
+    },
+    {
+      "english": "I'm looking for the train station.",
+      "hebrew": "אני מחפש את תחנת הרכבת.",
+      "transliteration": "Ani meḥapes et tachanat ha-rakevet",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T08:35:48.828685"
+    },
+    {
+      "english": "Where can I buy a ticket?",
+      "hebrew": "איפה קונים כרטיס?",
+      "transliteration": "Eifo konim kartis?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T08:35:48.828687"
     }
   ],
-  "last_updated": "2026-12-11T04:23:39.093865"
+  "last_updated": "2026-12-11T08:35:48.828689"
 }
