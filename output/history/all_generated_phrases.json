@@ -29112,7 +29112,28 @@
       "transliteration": "Ten li od shtei dakot, bevakasha.",
       "category": "Time",
       "generated_at": "2026-12-12T08:50:20.080515"
+    },
+    {
+      "english": "Start small, then keep going.",
+      "hebrew": "תתחיל קטן, ואז תמשיך.",
+      "transliteration": "Tehathil katan, az tehiśiməch.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T20:38:15.986585"
+    },
+    {
+      "english": "Take a breath, then try again.",
+      "hebrew": "קח נשימה, ואז תנסה שוב.",
+      "transliteration": "Kax neshima, az tețaseh shuv.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T20:38:15.986600"
+    },
+    {
+      "english": "You’re getting it, even if slowly.",
+      "hebrew": "אתה מבין, גם אם לאט.",
+      "transliteration": "Ata mevin, gam im ataṭ.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T20:38:15.986602"
     }
   ],
-  "last_updated": "2026-12-12T08:50:20.080517"
+  "last_updated": "2026-12-12T20:38:15.986604"
 }
