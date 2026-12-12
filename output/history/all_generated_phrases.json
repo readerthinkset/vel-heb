@@ -29091,7 +29091,28 @@
       "transliteration": "Teshane perat echad, v'tir'e she ze zaz",
       "category": "Creativity",
       "generated_at": "2026-12-12T04:10:17.517685"
+    },
+    {
+      "english": "Time, just slow down for a second.",
+      "hebrew": "זמן, תאט רגע.",
+      "transliteration": "Zman, ta'at rega.",
+      "category": "Time",
+      "generated_at": "2026-12-12T08:50:20.080500"
+    },
+    {
+      "english": "I’ll text you in a little while.",
+      "hebrew": "אני אתקשר אליך עוד מעט.",
+      "transliteration": "Ani etkaser elcha od me'at.",
+      "category": "Time",
+      "generated_at": "2026-12-12T08:50:20.080514"
+    },
+    {
+      "english": "Give me two more minutes, please.",
+      "hebrew": "תן לי עוד שתי דקות, בבקשה.",
+      "transliteration": "Ten li od shtei dakot, bevakasha.",
+      "category": "Time",
+      "generated_at": "2026-12-12T08:50:20.080515"
     }
   ],
-  "last_updated": "2026-12-12T04:10:17.517687"
+  "last_updated": "2026-12-12T08:50:20.080517"
 }
