@@ -29133,7 +29133,28 @@
       "transliteration": "Ata mevin, gam im ataṭ.",
       "category": "Motivation",
       "generated_at": "2026-12-12T20:38:15.986602"
+    },
+    {
+      "english": "Where should I park the car?",
+      "hebrew": "איפה חונים ליד כאן?",
+      "transliteration": "Eifo honim leyd ka’an?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T02:51:30.318337"
+    },
+    {
+      "english": "Is it safe to walk at night?",
+      "hebrew": "בטוח ללכת פה בלילה?",
+      "transliteration": "Batúach lelech po balayla?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T02:51:30.318349"
+    },
+    {
+      "english": "How long does it take by bus?",
+      "hebrew": "כמה זמן זה באוטובוס?",
+      "transliteration": "Kamá zman zeh be’oto bus?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T02:51:30.318351"
     }
   ],
-  "last_updated": "2026-12-12T20:38:15.986604"
+  "last_updated": "2026-12-13T02:51:30.318352"
 }
