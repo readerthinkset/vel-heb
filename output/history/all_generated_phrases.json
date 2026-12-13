@@ -29175,7 +29175,28 @@
       "transliteration": "Tishmor pasut, az teheesh.",
       "category": "Growth",
       "generated_at": "2026-12-13T06:55:11.757117"
+    },
+    {
+      "english": "You’re my favorite person to hang out with.",
+      "hebrew": "אתה הבן אדם הכי כיף להיפגש איתו.",
+      "transliteration": "Ata ha-ben adam haki kaf lehifages imo",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T19:52:21.949795"
+    },
+    {
+      "english": "I’m lucky to have you as my friend.",
+      "hebrew": "אני ממש בר מזל שיש לי אותך.",
+      "transliteration": "Ani mishemesh ber mezal sheyesh li otkha",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T19:52:21.949808"
+    },
+    {
+      "english": "Thanks for listening, even when I ramble.",
+      "hebrew": "תודה שאתה מקשיב, גם כשאני חופר.",
+      "transliteration": "Toda she-ata mekshiv, gam she-ani chofeur",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T19:52:21.949809"
     }
   ],
-  "last_updated": "2026-12-13T06:55:11.757119"
+  "last_updated": "2026-12-13T19:52:21.949811"
 }
