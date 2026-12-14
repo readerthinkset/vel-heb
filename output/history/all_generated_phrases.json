@@ -29238,7 +29238,28 @@
       "transliteration": "Ein dagot, ani mistader",
       "category": "Kindness",
       "generated_at": "2026-12-14T07:06:33.310942"
+    },
+    {
+      "english": "Good morning, hope you slept well.",
+      "hebrew": "בוקר טוב, מקווה שישנת טוב.",
+      "transliteration": "Boqer tov, mksve she-yeshanta tov",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T22:20:24.266422"
+    },
+    {
+      "english": "How’s it going today, really?",
+      "hebrew": "איך הולך לך היום, באמת?",
+      "transliteration": "Eikh holekh lekha hayom, be-emet",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T22:20:24.266436"
+    },
+    {
+      "english": "I’ll be there in five minutes.",
+      "hebrew": "אני אהיה שם בעוד חמש דקות.",
+      "transliteration": "Ani ehye sham od kame shesh dakot",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-14T22:20:24.266437"
     }
   ],
-  "last_updated": "2026-12-14T07:06:33.310944"
+  "last_updated": "2026-12-14T22:20:24.266438"
 }
