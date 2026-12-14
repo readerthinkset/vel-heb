@@ -29217,7 +29217,28 @@
       "transliteration": "Tesim lev letnuot, ve-az tetamsich",
       "category": "Directions",
       "generated_at": "2026-12-14T02:28:57.360652"
+    },
+    {
+      "english": "Take a breath, it’s okay.",
+      "hebrew": "קח נשימה, הכול בסדר.",
+      "transliteration": "Kakh neshima, hakol beseder",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T07:06:33.310926"
+    },
+    {
+      "english": "I’m listening, go on.",
+      "hebrew": "אני מקשיב, תמשיך.",
+      "transliteration": "Ani meקשiv, tamshikh",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T07:06:33.310940"
+    },
+    {
+      "english": "No worries, I’ve got this.",
+      "hebrew": "אין דאגות, אני מסתדר.",
+      "transliteration": "Ein dagot, ani mistader",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T07:06:33.310942"
     }
   ],
-  "last_updated": "2026-12-14T02:28:57.360654"
+  "last_updated": "2026-12-14T07:06:33.310944"
 }
