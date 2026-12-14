@@ -29196,7 +29196,28 @@
       "transliteration": "Toda she-ata mekshiv, gam she-ani chofeur",
       "category": "Friendship",
       "generated_at": "2026-12-13T19:52:21.949809"
+    },
+    {
+      "english": "Say it again, a little slower.",
+      "hebrew": "תגיד את זה שוב, קצת יותר לאט.",
+      "transliteration": "Tagid et ze shuv, ktsat yoter la-at",
+      "category": "Directions",
+      "generated_at": "2026-12-14T02:28:57.360637"
+    },
+    {
+      "english": "Start with the first sound, go on.",
+      "hebrew": "תתחיל מההתחלה, ותמשיך.",
+      "transliteration": "Tatchil me-ha-hatchala, vetamsich",
+      "category": "Directions",
+      "generated_at": "2026-12-14T02:28:57.360650"
+    },
+    {
+      "english": "Focus on the vowels, then continue.",
+      "hebrew": "תשים לב לתנועות, ואז תמשיך.",
+      "transliteration": "Tesim lev letnuot, ve-az tetamsich",
+      "category": "Directions",
+      "generated_at": "2026-12-14T02:28:57.360652"
     }
   ],
-  "last_updated": "2026-12-13T19:52:21.949811"
+  "last_updated": "2026-12-14T02:28:57.360654"
 }
