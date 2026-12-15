@@ -29259,7 +29259,28 @@
       "transliteration": "Ani ehye sham od kame shesh dakot",
       "category": "Common Expressions",
       "generated_at": "2026-12-14T22:20:24.266437"
+    },
+    {
+      "english": "Just one more minute, please.",
+      "hebrew": "עוד דקה אחת, בבקשה.",
+      "transliteration": "Od daka echad, bevakashah.",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T08:38:08.398788"
+    },
+    {
+      "english": "Two coffees, and I’m good.",
+      "hebrew": "שתי קופות, ואני מסודר.",
+      "transliteration": "Shtei kaupts, ve'ani mesudar.",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T08:38:08.398809"
+    },
+    {
+      "english": "Three, two, one—let’s go!",
+      "hebrew": "שלוש, שתיים, אחת—יאללה!",
+      "transliteration": "Shalosh, shtayim, achat—ya'alla!",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T08:38:08.398811"
     }
   ],
-  "last_updated": "2026-12-14T22:20:24.266438"
+  "last_updated": "2026-12-15T08:38:08.398813"
 }
