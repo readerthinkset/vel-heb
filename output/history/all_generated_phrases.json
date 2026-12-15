@@ -29280,7 +29280,28 @@
       "transliteration": "Shalosh, shtayim, achat—ya'alla!",
       "category": "Numbers",
       "generated_at": "2026-12-15T08:38:08.398811"
+    },
+    {
+      "english": "The stream gurgles under the bridge.",
+      "hebrew": "הנחל מגרגר מתחת לגשר.",
+      "transliteration": "Ha-nahal m'garger mitachat la-giser.",
+      "category": "Nature",
+      "generated_at": "2026-12-15T13:23:00.068079"
+    },
+    {
+      "english": "Birds hop along the path, early.",
+      "hebrew": "הציפורים מדלגות על השביל, מוקדם.",
+      "transliteration": "Ha-tsiporim medaldegot al ha-shvil, mukdam.",
+      "category": "Nature",
+      "generated_at": "2026-12-15T13:23:00.068094"
+    },
+    {
+      "english": "The sky turns pink before sunset.",
+      "hebrew": "השמיים נהיים ורודים לפני השקיעה.",
+      "transliteration": "Ha-shamayim ne'ehim verodim lifnei ha-skiya.",
+      "category": "Nature",
+      "generated_at": "2026-12-15T13:23:00.068095"
     }
   ],
-  "last_updated": "2026-12-15T08:38:08.398813"
+  "last_updated": "2026-12-15T13:23:00.068096"
 }
