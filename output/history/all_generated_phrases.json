@@ -29385,7 +29385,28 @@
       "transliteration": "Kol hakavod, tsadakta legamrei",
       "category": "Compliments",
       "generated_at": "2026-12-16T15:56:08.208749"
+    },
+    {
+      "english": "The dog wags its tail, happily.",
+      "hebrew": "הכלב מנענע בזנב, בשמחה.",
+      "transliteration": "Ha-kelev mena'na be-zanav, be-simcha.",
+      "category": "Animals",
+      "generated_at": "2026-12-16T20:17:29.757169"
+    },
+    {
+      "english": "The cat sneaks in, then sleeps.",
+      "hebrew": "החתול נכנס בשקט, ונרדם.",
+      "transliteration": "Ha-chatul nikhnas be-shaket, venirdam.",
+      "category": "Animals",
+      "generated_at": "2026-12-16T20:17:29.757179"
+    },
+    {
+      "english": "The bird lands nearby, chirping softly.",
+      "hebrew": "הציפור נוחתת לידי, מצייצת בשקט.",
+      "transliteration": "Ha-tzipor nochetet li-yadi, metza'tzet be-shaket.",
+      "category": "Animals",
+      "generated_at": "2026-12-16T20:17:29.757181"
     }
   ],
-  "last_updated": "2026-12-16T15:56:08.208751"
+  "last_updated": "2026-12-16T20:17:29.757183"
 }
