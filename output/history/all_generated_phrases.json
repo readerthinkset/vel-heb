@@ -29343,7 +29343,28 @@
       "transliteration": "Lo lemaher, kach/yi et hazman.",
       "category": "Culture",
       "generated_at": "2026-12-16T05:01:38.167411"
+    },
+    {
+      "english": "We light candles, and feel peace.",
+      "hebrew": "אנחנו מדליקים נרות, ומרגישים שקט.",
+      "transliteration": "אנחנו מדליקים נרות, ומרגישים שקט",
+      "category": "Holidays",
+      "generated_at": "2026-12-16T08:06:53.583021"
+    },
+    {
+      "english": "Come, let's eat together, right now.",
+      "hebrew": "בואו, נאכל יחד עכשיו.",
+      "transliteration": "בואו, נאכל יחד עכשיו",
+      "category": "Holidays",
+      "generated_at": "2026-12-16T08:06:53.583035"
+    },
+    {
+      "english": "Tonight we say blessings, before eating.",
+      "hebrew": "הערב אנחנו מברכים, לפני האוכל.",
+      "transliteration": "הערב אנחנו מברכים, לפני האוכל",
+      "category": "Holidays",
+      "generated_at": "2026-12-16T08:06:53.583036"
     }
   ],
-  "last_updated": "2026-12-16T05:01:38.167413"
+  "last_updated": "2026-12-16T08:06:53.583038"
 }
