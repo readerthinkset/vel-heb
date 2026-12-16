@@ -29406,7 +29406,28 @@
       "transliteration": "Ha-tzipor nochetet li-yadi, metza'tzet be-shaket.",
       "category": "Animals",
       "generated_at": "2026-12-16T20:17:29.757181"
+    },
+    {
+      "english": "Keep going, even when you’re stuck.",
+      "hebrew": "תמשיך, גם כשנתקעת.",
+      "transliteration": "Tamshech, gam shenitka'ta",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T23:29:15.126254"
+    },
+    {
+      "english": "Try again, without rushing yourself.",
+      "hebrew": "תנסה שוב, בלי למהר.",
+      "transliteration": "Ta'seea shuv, bli leha'imar",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T23:29:15.126270"
+    },
+    {
+      "english": "Slow down, and say it again.",
+      "hebrew": "תאט קצת, ותאמר שוב.",
+      "transliteration": "Ta'at k'tzat, ve-ta'amar shuv",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T23:29:15.126273"
     }
   ],
-  "last_updated": "2026-12-16T20:17:29.757183"
+  "last_updated": "2026-12-16T23:29:15.126275"
 }
