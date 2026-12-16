@@ -29322,7 +29322,28 @@
       "transliteration": "Tisharad had, tira et ha-mishak.",
       "category": "Sports",
       "generated_at": "2026-12-16T01:02:50.775193"
+    },
+    {
+      "english": "Come in, it’s nice to see you.",
+      "hebrew": "כנס",
+      "transliteration": "Knas/i, kif lehit so'ot otcha.",
+      "category": "Culture",
+      "generated_at": "2026-12-16T05:01:38.167389"
+    },
+    {
+      "english": "Before you eat, wash your hands.",
+      "hebrew": "לפני שאוכלים, נוטלים ידיים.",
+      "transliteration": "Lifnei she'okhlim, no'tlim yadayim.",
+      "category": "Culture",
+      "generated_at": "2026-12-16T05:01:38.167408"
+    },
+    {
+      "english": "Don’t rush, take your time.",
+      "hebrew": "לא למהר, קח",
+      "transliteration": "Lo lemaher, kach/yi et hazman.",
+      "category": "Culture",
+      "generated_at": "2026-12-16T05:01:38.167411"
     }
   ],
-  "last_updated": "2026-12-16T01:02:50.775197"
+  "last_updated": "2026-12-16T05:01:38.167413"
 }
