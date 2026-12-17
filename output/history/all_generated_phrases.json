@@ -29427,7 +29427,28 @@
       "transliteration": "Ta'at k'tzat, ve-ta'amar shuv",
       "category": "Perseverance",
       "generated_at": "2026-12-16T23:29:15.126273"
+    },
+    {
+      "english": "I can't sign in right now.",
+      "hebrew": "אני לא מצליח להתחבר עכשיו.",
+      "transliteration": "Ani lo matzliach lehitaber akshav",
+      "category": "Technology",
+      "generated_at": "2026-12-17T11:36:45.619569"
+    },
+    {
+      "english": "What does this button do?",
+      "hebrew": "מה עושה הכפתור הזה?",
+      "transliteration": "Ma oseh hakhotper haze?",
+      "category": "Technology",
+      "generated_at": "2026-12-17T11:36:45.619581"
+    },
+    {
+      "english": "My phone is running out of battery.",
+      "hebrew": "הסוללה בטלפון נגמרת לי.",
+      "transliteration": "Hasolela batelfon nignemeret li",
+      "category": "Technology",
+      "generated_at": "2026-12-17T11:36:45.619583"
     }
   ],
-  "last_updated": "2026-12-16T23:29:15.126275"
+  "last_updated": "2026-12-17T11:36:45.619585"
 }
