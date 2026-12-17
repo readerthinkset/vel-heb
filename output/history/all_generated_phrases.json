@@ -29448,7 +29448,28 @@
       "transliteration": "Hasolela batelfon nignemeret li",
       "category": "Technology",
       "generated_at": "2026-12-17T11:36:45.619583"
+    },
+    {
+      "english": "Can I try this on in store?",
+      "hebrew": "אפשר לנסות את זה כאן?",
+      "transliteration": "Efshr lynaso et ze k'an?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T17:14:18.891955"
+    },
+    {
+      "english": "Do you have it in another color?",
+      "hebrew": "יש לך את זה בצבע אחר?",
+      "transliteration": "Yesh lecha et ze betsavar aher?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T17:14:18.891970"
+    },
+    {
+      "english": "What’s the best price you can do?",
+      "hebrew": "מה המחיר הכי טוב שאפשר?",
+      "transliteration": "Ma hamechir haki tov sheefshar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T17:14:18.891972"
     }
   ],
-  "last_updated": "2026-12-17T11:36:45.619585"
+  "last_updated": "2026-12-17T17:14:18.891974"
 }
