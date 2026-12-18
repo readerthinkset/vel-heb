@@ -29490,7 +29490,28 @@
       "transliteration": "Ani a'mshikh, lo mesane mah.",
       "category": "Hope",
       "generated_at": "2026-12-17T21:20:09.501160"
+    },
+    {
+      "english": "Not bad, what about you?",
+      "hebrew": "לא רע, מה איתך?",
+      "transliteration": "Lo ra, ma itcha?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-18T11:11:08.999300"
+    },
+    {
+      "english": "I’m doing okay, thanks.",
+      "hebrew": "בסדר גמור, תודה.",
+      "transliteration": "Beseder gamur, toda.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-18T11:11:08.999312"
+    },
+    {
+      "english": "Where are you headed?",
+      "hebrew": "לאן אתה הולך?",
+      "transliteration": "Le'an ata holech?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-18T11:11:08.999314"
     }
   ],
-  "last_updated": "2026-12-17T21:20:09.501162"
+  "last_updated": "2026-12-18T11:11:08.999316"
 }
