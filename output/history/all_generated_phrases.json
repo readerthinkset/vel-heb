@@ -29511,7 +29511,28 @@
       "transliteration": "Le'an ata holech?",
       "category": "Small Talk",
       "generated_at": "2026-12-18T11:11:08.999314"
+    },
+    {
+      "english": "Mom, are you free right now?",
+      "hebrew": "אמא, את פנויה עכשיו?",
+      "transliteration": "Ima, at penuya akhshav?",
+      "category": "Family",
+      "generated_at": "2026-12-18T16:46:38.324283"
+    },
+    {
+      "english": "Dad, we’re ready to leave now.",
+      "hebrew": "אבא, אנחנו מוכנים לצאת עכשיו.",
+      "transliteration": "Aba, anachnu mukhanim letsaat akhshav.",
+      "category": "Family",
+      "generated_at": "2026-12-18T16:46:38.324294"
+    },
+    {
+      "english": "Hi, everyone, come in, please.",
+      "hebrew": "היי לכולם, תיכנסו בבקשה.",
+      "transliteration": "Hai lekhulam, tikhnesu bevakasha.",
+      "category": "Family",
+      "generated_at": "2026-12-18T16:46:38.324296"
     }
   ],
-  "last_updated": "2026-12-18T11:11:08.999316"
+  "last_updated": "2026-12-18T16:46:38.324298"
 }
