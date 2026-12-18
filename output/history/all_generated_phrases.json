@@ -29532,7 +29532,28 @@
       "transliteration": "Hai lekhulam, tikhnesu bevakasha.",
       "category": "Family",
       "generated_at": "2026-12-18T16:46:38.324296"
+    },
+    {
+      "english": "Thanks, this really helped me today.",
+      "hebrew": "תודה, זה ממש עזר לי היום.",
+      "transliteration": "Toda, ze ma mash ezer li hayom.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T21:14:27.598255"
+    },
+    {
+      "english": "I’m grateful for you, genuinely.",
+      "hebrew": "אני באמת אסיר תודה לך.",
+      "transliteration": "Ani be’emet asir toda lecha.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T21:14:27.598270"
+    },
+    {
+      "english": "Thank you, I needed that support.",
+      "hebrew": "תודה, ממש הייתי צריך את זה.",
+      "transliteration": "Toda, ma mash hayiti tzarich et ze.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T21:14:27.598271"
     }
   ],
-  "last_updated": "2026-12-18T16:46:38.324298"
+  "last_updated": "2026-12-18T21:14:27.598273"
 }
