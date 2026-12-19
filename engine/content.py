@@ -253,6 +253,8 @@ def generate_phrases(category_english: str, num_phrases: int = 5) -> list:
                     p = _normalize_phrase(item)
                     if not p:
                         continue
+                    if not p.get("transliteration"):
+                        continue  # the pronunciation line is part of every lesson
                     key_en = p["english"].lower().strip()
                     key_nat = p["native"].lower().strip()
                     if key_en in used_en or key_nat in used_nat:

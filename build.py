@@ -19,6 +19,7 @@ import config
 from config import CATEGORIES, CATEGORY_META, RECIPES
 from engine import audio, content, renderer, timeline, tts
 from storybook_set import SETS as STORYBOOK_SETS
+from grove_worlds import WORLDS as GROVE_WORLDS
 
 if sys.platform == "win32":
     sys.stdout.reconfigure(encoding="utf-8")
@@ -37,7 +38,7 @@ def parse_args():
     parser.add_argument("--style", choices=list(config.SCENE_DIRS), help="visual style (poster or storybook)")
     parser.add_argument("--new-theme", "--new-palette", dest="new_theme", action="store_true", help="generate a new seed-based colour palette for this build")
     parser.add_argument("--cast", help="storybook cast: left,pond,mid,right (e.g. cat,duck,panda,bunny)")
-    parser.add_argument("--world", "--set", dest="world_set", choices=STORYBOOK_SETS, help="storybook world (background)")
+    parser.add_argument("--world", "--set", dest="world_set", choices=tuple(STORYBOOK_SETS) + GROVE_WORLDS, help="world (storybook set or grove world)")
     parser.add_argument("--skip-video", action="store_true", help="build phrases, audio and timeline only")
     parser.add_argument("--open", action="store_true", help="open the interactive preview when finished")
     parser.add_argument("--list-categories", action="store_true", help="print all categories and exit")
@@ -147,6 +148,26 @@ def main() -> int:
             from storybook_cast import next_storybook_cast
 
             recipe = {**recipe, "cast": next_storybook_cast(recipe.get("set", "garden"))}
+    if recipe.get("style") == "grove":
+        if args.world_set:
+            recipe = {**recipe, "set": args.world_set}
+        else:
+            from grove_worlds import next_grove_world
+
+            recipe = {**recipe, "set": next_grove_world()}
+        if args.cast:
+            recipe = {**recipe, "cast": {"hero": args.cast}}
+        else:
+            from grove_worlds import next_grove_hero
+
+            recipe = {**recipe, "cast": {"hero": next_grove_hero()}}
+        from grove_worlds import grove_flag
+
+        config.LANGUAGE["flag"] = grove_flag()
+        if recipe.get("native_rate"):
+            # learner pace: the target language is spoken slower than the channel default
+            config.LANGUAGE["native_rate"] = recipe["native_rate"]
+            print(f"[voice] native rate {recipe['native_rate']}")
     if args.new_theme:
         if args.theme:
             raise SystemExit("Use either --theme or --new-theme, not both")

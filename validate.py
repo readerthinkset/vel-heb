@@ -108,8 +108,9 @@ def main() -> int:
     elif not (config.scene_dir(style) / "index.html").exists():
         errors.append(f"missing scene: {config.scene_dir(style) / 'index.html'}")
     world_set = timeline.get("set") or metadata.get("set") or "garden"
-    if world_set not in STORYBOOK_SETS:
-        errors.append(f"unknown storybook set: {world_set!r}")
+    from grove_worlds import WORLDS as GROVE_WORLDS
+    if world_set not in (GROVE_WORLDS if style == "grove" else STORYBOOK_SETS):
+        errors.append(f"unknown world: {world_set!r}")
 
     video = Path(metadata["video"]) if metadata.get("video") else lesson / "final_reel.mp4"
     actual = 0.0

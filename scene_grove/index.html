@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Velocity · Grove Quest</title>
+<link rel="stylesheet" href="script-font.css">
+<link rel="stylesheet" href="grove.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="world" width="1080" height="1920"></canvas>
+
+  <div id="hud">
+    <div id="topbar">
+      <div class="tb-flag"><img id="flagImg" alt=""></div>
+      <div class="brand-text"><b id="brandTop">VELOCITY</b><span id="brandBottom">SPANISH</span></div>
+    </div>
+    <div id="stats">
+      <div class="pill stat" id="coinPill"><svg viewBox="0 0 40 40" class="coin-ico"><circle cx="20" cy="20" r="17" fill="#FFC62E" stroke="#C98A0A" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="none" stroke="#FFE58A" stroke-width="3"/></svg><b id="coins">0</b></div>
+      <div class="pill stat" id="xpPill"><svg viewBox="0 0 40 40" class="star-ico"><path d="M20 3 L25 15 L38 16 L28 25 L31 38 L20 31 L9 38 L12 25 L2 16 L15 15Z" fill="#FFD84D" stroke="#C98A0A" stroke-width="2.5" stroke-linejoin="round"/></svg><b id="xp">0</b><i>XP</i></div>
+    </div>
+    <div id="track"><span class="track-label">QUEST</span>
+      <div class="vine"><div class="vine-fill" id="vineFill"></div></div>
+      <div class="node" id="node0"><span>1</span></div>
+      <div class="node" id="node1"><span>2</span></div>
+      <div class="node" id="node2"><span>3</span></div>
+      <div class="chest" id="chest"><svg viewBox="0 0 64 56"><rect x="6" y="22" width="52" height="30" rx="6" fill="#B5652B" stroke="#6B3510" stroke-width="4"/><path d="M6 26 C6 8 58 8 58 26Z" fill="#D9843F" stroke="#6B3510" stroke-width="4"/><rect x="27" y="22" width="10" height="14" rx="3" fill="#FFD84D" stroke="#6B3510" stroke-width="3"/></svg></div>
+    </div>
+  </div>
+
+  <div id="hook">
+    <div class="hook-q">Can you say these<br>in <span id="hookLang">Spanish</span>?</div>
+    <div class="hook-sub"><b id="hookN">3</b> quests · guess before <span class="heroName">Sprout</span>!</div>
+  </div>
+
+  <div id="quest" class="card">
+    <div class="card-head">
+      <span class="ribbon" id="questNo">QUEST 1/3</span>
+      <span class="chip" id="questCat">Love</span>
+      <span class="lang-label en-tag"><i class="dot en"></i>ENGLISH</span>
+    </div>
+    <div id="enText" class="en-text"></div>
+  </div>
+
+  <div id="guess" class="card">
+    <div class="g-ring"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="52"/><circle id="gArc" class="g-arc" cx="60" cy="60" r="52"/></svg><b id="gNum">3</b></div>
+    <div class="g-text"><b>GUESS IT!</b><span>Say it in <i id="gLang">Spanish</i> first!</span></div>
+  </div>
+
+  <div id="answer" class="card">
+    <div class="lang-label gold"><i class="dot nat"></i><span id="natLabel">ESPAÑOL</span></div>
+    <div id="tiles" class="tiles"></div>
+    <div id="sayLike" class="say-like"><span class="say-tag" id="sayTag">SAY IT LIKE</span><span id="sayText"></span></div>
+  </div>
+
+  <div id="turn"><div class="mic"><svg viewBox="0 0 40 40"><rect x="13" y="4" width="14" height="22" rx="7" fill="#fff"/><path d="M8 19 C8 33 32 33 32 19" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M20 31 V37" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><i class="ring r1"></i><i class="ring r2"></i></div><b>YOUR TURN · SAY IT!</b></div>
+
+  <div id="praise"><span id="praiseText">PERFECT!</span><b>+10 XP</b></div>
+
+  <div id="outro">
+    <div class="outro-ribbon">QUEST COMPLETE!</div>
+    <div class="outro-stars"><i id="star0">★</i><i id="star1">★</i><i id="star2">★</i></div>
+    <div class="outro-xp" id="outroXp">+30 XP</div>
+    <div id="ask">How many did you get?<br><b>Comment <span id="askNums">1, 2 or 3</span>!</b></div>
+    <div class="outro-follow"><svg class="bell" viewBox="0 0 40 40"><path d="M20 5 C12 5 10 12 10 18 V25 L6 30 H34 L30 25 V18 C30 12 28 5 20 5Z" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="33" r="4" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5"/></svg><b>FOLLOW</b><span id="outroHandle">@velocityspanish</span></div>
+  </div>
+
+  <canvas id="fx" width="1080" height="1920"></canvas>
+</div>
+<script src="worlds.js"></script>
+<script src="characters.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>

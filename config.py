@@ -19,6 +19,7 @@ SCENE_DIR = BASE_DIR / "scene"
 SCENE_DIRS = {
     "poster": SCENE_DIR,
     "storybook": BASE_DIR / "scene_storybook",
+    "grove": BASE_DIR / "scene_grove",
 }
 
 
@@ -222,6 +223,11 @@ RECIPES = [
         {
         "id": "storybook-3", "theme": "duo", "phrases": 3, "pace": "tight", "music": "bright",
         "hook": "question", "style": "storybook", "intro": 2.0, "outro": 3.6,
+    },
+    {
+        # Grove Quest: game world, hook on frame 0, 3-2-1 guess before each answer, comment prompt at the end.
+        "id": "grove-3", "theme": "duo", "phrases": 3, "pace": "standard", "music": "bright",
+        "hook": "question", "style": "grove", "intro": 1.3, "outro": 3.6, "guess": 1.6, "native_rate": "-22%",
     },
 ]
 

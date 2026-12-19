@@ -139,7 +139,7 @@ jobs:
           CAST: ${{ github.event.inputs.cast }}
           PHRASES: ${{ github.event.inputs.phrases }}
         run: |
-          args=(--recipe storybook-3)
+          args=(--recipe grove-3)
           if [ -n "$CATEGORY" ]; then args+=(--category "$CATEGORY"); fi
           if [ -n "$THEME" ]; then args+=(--theme "$THEME"); fi
           if [ -n "$WORLD" ]; then args+=(--world "$WORLD"); fi
@@ -188,6 +188,8 @@ jobs:
             output/history/storybook_theme_deck.json \
             output/history/storybook_set_deck.json \
             output/history/storybook_cast.json \
+            output/history/grove_world_deck.json \
+            output/history/grove_hero_deck.json \
             output/history/generated_themes.json; do
             if [ -f "$file" ]; then git add -f "$file"; fi
           done

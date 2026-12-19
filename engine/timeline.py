@@ -26,6 +26,7 @@ def estimate_duration(clips: list, recipe: dict) -> float:
             p["en_card_in"]
             + clip["en_duration"]
             + p["gap_en_native"]
+            + float(recipe.get("guess", 0))
             + p["native_card_lead"]
             + clip["vi_duration"]
             + p["gap_before_echo"]
@@ -42,6 +43,7 @@ def build_timeline(phrases: list, audio: list, category: str, recipe: dict) -> d
     intro = float(recipe.get("intro", config.INTRO_DURATION))
     outro = float(recipe.get("outro", config.OUTRO_DURATION))
     n = len(phrases)
+    guess = float(recipe.get("guess", 0))
     hook = config.HOOKS.get(recipe.get("hook", "count"), config.HOOKS["count"]).format(n=n)
 
     sfx = [
@@ -59,7 +61,8 @@ def build_timeline(phrases: list, audio: list, category: str, recipe: dict) -> d
         start = cursor
         en_start = start + p["en_card_in"]
         en_end = en_start + clip["en_duration"]
-        nat_reveal = en_end + p["gap_en_native"]
+        guess_start = en_end + 0.12
+        nat_reveal = en_end + p["gap_en_native"] + guess
         vi_start = nat_reveal + p["native_card_lead"]
         vi_end = vi_start + clip["vi_duration"]
         vi_repeat_start = vi_end + p["gap_before_echo"]
@@ -88,6 +91,7 @@ def build_timeline(phrases: list, audio: list, category: str, recipe: dict) -> d
             "end": round(end, 3),
             "en_start": round(en_start, 3),
             "en_end": round(en_end, 3),
+            "guess_start": round(guess_start, 3),
             "nat_reveal": round(nat_reveal, 3),
             "vi_start": round(vi_start, 3),
             "vi_end": round(vi_end, 3),
@@ -98,6 +102,9 @@ def build_timeline(phrases: list, audio: list, category: str, recipe: dict) -> d
             "vi_words_repeat": vi_words_repeat,
         })
 
+        if guess >= 0.6:
+            for k in range(3):
+                sfx.append({"t": round(guess_start + 0.15 + k * (guess - 0.3) / 3, 3), "kind": "pop", "gain": 0.14})
         sfx.extend([
             {"t": round(nat_reveal, 3), "kind": "pop", "gain": 0.38},
             {"t": round(vi_repeat_start, 3), "kind": "pop", "gain": 0.22},
@@ -138,6 +145,7 @@ def build_timeline(phrases: list, audio: list, category: str, recipe: dict) -> d
             "translit_label": config.LANGUAGE["translit_label"],
             "rtl": config.LANGUAGE.get("rtl", False),
             "char_tiles": config.LANGUAGE.get("char_tiles", False),
+            "flag": config.LANGUAGE.get("flag", ""),
         },
         "category": {
             "english": category,
