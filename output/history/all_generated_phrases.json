@@ -29658,7 +29658,28 @@
       "transliteration": "Kach neshima, vetitchil mechad la at.",
       "category": "Success",
       "generated_at": "2026-12-20T16:07:40.408170"
+    },
+    {
+      "english": "Track your spending, even the small stuff.",
+      "hebrew": "תעקבו אחרי ההוצאות, גם הקטנות.",
+      "transliteration": "TehaKevo acharei ha'hotzaot, gam haKtANot",
+      "category": "Finance",
+      "generated_at": "2026-12-20T20:37:12.363900"
+    },
+    {
+      "english": "Set a limit, and stick to it.",
+      "hebrew": "תגדירו גבול, ותדבקו בו.",
+      "transliteration": "Tagdiriu gvuL, vetidbequ bo",
+      "category": "Finance",
+      "generated_at": "2026-12-20T20:37:12.363911"
+    },
+    {
+      "english": "Pay yourself first, then relax.",
+      "hebrew": "קודם תפרישו לעצמכם, אחר כך נרגעים.",
+      "transliteration": "Kodem tehafriSHu le'atzmehem, achar kach nirmA'Gim",
+      "category": "Finance",
+      "generated_at": "2026-12-20T20:37:12.363913"
     }
   ],
-  "last_updated": "2026-12-20T16:07:40.408172"
+  "last_updated": "2026-12-20T20:37:12.363915"
 }
