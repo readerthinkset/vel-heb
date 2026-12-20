@@ -29616,7 +29616,28 @@
       "transliteration": "Muzeer, aval ani merutza akhshav.",
       "category": "Feelings",
       "generated_at": "2026-12-19T20:21:13.021802"
+    },
+    {
+      "english": "I’m crazy about you, באמת.",
+      "hebrew": "אני ממש מאוהב בך, באמת.",
+      "transliteration": "Ani mamash me’ohav becha, be’emet.",
+      "category": "Love",
+      "generated_at": "2026-12-20T10:44:54.094672"
+    },
+    {
+      "english": "You calm me down, like always.",
+      "hebrew": "את מרגיעה אותי, כמו תמיד.",
+      "transliteration": "At merage’a oti, kamo tamid.",
+      "category": "Love",
+      "generated_at": "2026-12-20T10:44:54.094684"
+    },
+    {
+      "english": "Say my name, and I melt.",
+      "hebrew": "תגיד את השם שלי, ואני נמס.",
+      "transliteration": "Tagid et haShem shelí, ve’ani nמס.",
+      "category": "Love",
+      "generated_at": "2026-12-20T10:44:54.094686"
     }
   ],
-  "last_updated": "2026-12-19T20:21:13.021805"
+  "last_updated": "2026-12-20T10:44:54.094688"
 }
