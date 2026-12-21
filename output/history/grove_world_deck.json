@@ -1,6 +1,5 @@
 {
   "deck": [
-    "bamboo",
     "meadow",
     "lake",
     "beach",
@@ -21,7 +20,8 @@
     "sunflower",
     "orchard",
     "sakura",
-    "islands"
+    "islands",
+    "bamboo"
   ],
-  "updated": "2026-12-21T12:52:34.150395"
+  "updated": "2026-12-21T20:13:46.886194"
 }

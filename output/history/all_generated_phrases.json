@@ -29700,7 +29700,28 @@
       "transliteration": "Ten li rega levadok.",
       "category": "Time",
       "generated_at": "2026-12-21T12:52:41.731631"
+    },
+    {
+      "english": "Nice, you’re getting it now.",
+      "hebrew": "יפה, אתה ממש תופס.",
+      "transliteration": "Yafe, ata mamesh tofes.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T20:13:55.195642"
+    },
+    {
+      "english": "Good job, keep practicing today.",
+      "hebrew": "כל הכבוד, תתרגל היום.",
+      "transliteration": "Kol hakavod, te'terogel hayom.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T20:13:55.195657"
+    },
+    {
+      "english": "Don’t worry, you’re doing fine.",
+      "hebrew": "לא נורא, הולך לך טוב.",
+      "transliteration": "Lo nora, holech lecha tov.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T20:13:55.195659"
     }
   ],
-  "last_updated": "2026-12-21T12:52:41.731633"
+  "last_updated": "2026-12-21T20:13:55.195660"
 }
