@@ -29721,7 +29721,28 @@
       "transliteration": "Lo nora, holech lecha tov.",
       "category": "Confidence",
       "generated_at": "2026-12-21T20:13:55.195659"
+    },
+    {
+      "english": "You always make me smile.",
+      "hebrew": "אתה תמיד גורם לי לחייך.",
+      "transliteration": "Ata tamid gorem li lechokhiy.",
+      "category": "Friendship",
+      "generated_at": "2026-12-21T23:40:18.835192"
+    },
+    {
+      "english": "Thanks for being there, really.",
+      "hebrew": "באמת תודה שאתה שם.",
+      "transliteration": "Beemet todah she'ata sham.",
+      "category": "Friendship",
+      "generated_at": "2026-12-21T23:40:18.835203"
+    },
+    {
+      "english": "I can talk to you anytime.",
+      "hebrew": "אני יכול לדבר איתך בכל רגע.",
+      "transliteration": "Ani yachol ledaber itkha bechol rega.",
+      "category": "Friendship",
+      "generated_at": "2026-12-21T23:40:18.835205"
     }
   ],
-  "last_updated": "2026-12-21T20:13:55.195660"
+  "last_updated": "2026-12-21T23:40:18.835207"
 }
