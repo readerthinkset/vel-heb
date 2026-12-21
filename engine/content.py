@@ -239,13 +239,12 @@ def generate_phrases(category_english: str, num_phrases: int = 5) -> list:
         p["english"] for p in history["phrases"] if p.get("category") == category_english
     ][-30:]
 
-    models = [config.AI_MODEL]
-    if "gemini-fast" not in models:
-        models.append("gemini-fast")
+    # configured model first, then free-tier models (gemini-fast became paid-only)
+    models = list(dict.fromkeys([config.AI_MODEL, "openai/gpt-6-luna", "deepseek/deepseek-v4.1-flash-1017"]))
 
     if config.POLLINATIONS_API_KEY:
         for attempt in range(5):
-            model = models[0] if attempt < 3 else models[-1]
+            model = models[min(attempt // 2, len(models) - 1)]
             try:
                 phrases = _request_phrases(category_english, category_native, recent_english, num_phrases, attempt, model)
                 unique = []
