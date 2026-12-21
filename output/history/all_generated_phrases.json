@@ -29679,7 +29679,28 @@
       "transliteration": "Kodem tehafriSHu le'atzmehem, achar kach nirmA'Gim",
       "category": "Finance",
       "generated_at": "2026-12-20T20:37:12.363913"
+    },
+    {
+      "english": "Hold on, I’m on my way.",
+      "hebrew": "רגע, אני בדרך אליך.",
+      "transliteration": "Rega, ani ba'derech elecha.",
+      "category": "Time",
+      "generated_at": "2026-12-21T12:52:41.731618"
+    },
+    {
+      "english": "We’ll talk in a minute.",
+      "hebrew": "נדבר עוד דקה.",
+      "transliteration": "Nedaber od daka.",
+      "category": "Time",
+      "generated_at": "2026-12-21T12:52:41.731629"
+    },
+    {
+      "english": "Give me a moment to check.",
+      "hebrew": "תן לי רגע לבדוק.",
+      "transliteration": "Ten li rega levadok.",
+      "category": "Time",
+      "generated_at": "2026-12-21T12:52:41.731631"
     }
   ],
-  "last_updated": "2026-12-20T20:37:12.363915"
+  "last_updated": "2026-12-21T12:52:41.731633"
 }
