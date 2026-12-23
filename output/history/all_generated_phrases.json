@@ -29805,7 +29805,28 @@
       "transliteration": "Yesh lanu echad et ha-sheniya betech",
       "category": "Relationships",
       "generated_at": "2026-12-22T22:09:33.838475"
+    },
+    {
+      "english": "Good morning, I need a quick drink.",
+      "hebrew": "בוקר טוב, אני צריך משהו מהיר.",
+      "transliteration": "Boker tov, ani tsarij meshehu mehir.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-23T12:11:32.481559"
+    },
+    {
+      "english": "Do you have anything caffeine-free?",
+      "hebrew": "יש לכם קפה בלי קפאין?",
+      "transliteration": "Yesh lachem kafe bli kafein?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-23T12:11:32.481577"
+    },
+    {
+      "english": "Can I get it iced, please?",
+      "hebrew": "אפשר לקרר עם קרח, בבקשה?",
+      "transliteration": "Efshar lekarer im karach, bevakasha?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-23T12:11:32.481587"
     }
   ],
-  "last_updated": "2026-12-22T22:09:33.838477"
+  "last_updated": "2026-12-23T12:11:32.481591"
 }
