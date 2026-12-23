@@ -29847,7 +29847,28 @@
       "transliteration": "Techalif tifkidim ledaka, tedaméin",
       "category": "Creativity",
       "generated_at": "2026-12-23T17:54:45.624954"
+    },
+    {
+      "english": "I’m sorry, you didn’t deserve that.",
+      "hebrew": "סליחה, לא היית אמור לסבול את זה.",
+      "transliteration": "Slicha, lo hayita amur lesbol et ze.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T22:02:22.502356"
+    },
+    {
+      "english": "Are you okay? Tell me honestly.",
+      "hebrew": "אתה בסדר? תגיד לי בכנות.",
+      "transliteration": "Ata baseder? Tagid li be’chanut.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T22:02:22.502370"
+    },
+    {
+      "english": "I’ve got you, let’s do this together.",
+      "hebrew": "אני איתך, בוא נעשה את זה יחד.",
+      "transliteration": "Ani itach, bo na’ase et ze yachad.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T22:02:22.502372"
     }
   ],
-  "last_updated": "2026-12-23T17:54:45.624956"
+  "last_updated": "2026-12-23T22:02:22.502374"
 }
