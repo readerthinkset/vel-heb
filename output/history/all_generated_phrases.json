@@ -29826,7 +29826,28 @@
       "transliteration": "Efshar lekarer im karach, bevakasha?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-23T12:11:32.481587"
+    },
+    {
+      "english": "Break the pattern, try something else.",
+      "hebrew": "שבּור את הדפוס, תנסה משהו אחר.",
+      "transliteration": "Shevor et hadfus, teyné mshéhu aher",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T17:54:45.624939"
+    },
+    {
+      "english": "Say it simply, then make it better.",
+      "hebrew": "תגיד את זה פשוט, ואז תשפר.",
+      "transliteration": "Tagid et ze pošēt, v’az tishavér",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T17:54:45.624952"
+    },
+    {
+      "english": "Switch roles for a minute, imagine.",
+      "hebrew": "תחליף תפקידים לדקה, תדמיין.",
+      "transliteration": "Techalif tifkidim ledaka, tedaméin",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T17:54:45.624954"
     }
   ],
-  "last_updated": "2026-12-23T12:11:32.481591"
+  "last_updated": "2026-12-23T17:54:45.624956"
 }
