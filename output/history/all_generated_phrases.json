@@ -29931,7 +29931,28 @@
       "transliteration": "Ani kol kach ga'ah vach,",
       "category": "Emotions",
       "generated_at": "2026-12-24T22:03:03.780420"
+    },
+    {
+      "english": "Say it again, you’ll remember faster.",
+      "hebrew": "תגיד שוב, ותזכור מהר יותר.",
+      "transliteration": "Tagid shuv, vetizkor mahr yoter.",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T12:04:58.924121"
+    },
+    {
+      "english": "Ask how to say it.",
+      "hebrew": "תשאל איך אומרים את זה.",
+      "transliteration": "Tishal eich omrim et ze.",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T12:04:58.924137"
+    },
+    {
+      "english": "I’m learning, so be patient.",
+      "hebrew": "אני לומד",
+      "transliteration": "Ani lomed/et, az tiheye savlani.",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T12:04:58.924139"
     }
   ],
-  "last_updated": "2026-12-24T22:03:03.780421"
+  "last_updated": "2026-12-25T12:04:58.924140"
 }
