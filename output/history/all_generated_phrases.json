@@ -29952,7 +29952,28 @@
       "transliteration": "Ani lomed/et, az tiheye savlani.",
       "category": "Purpose",
       "generated_at": "2026-12-25T12:04:58.924139"
+    },
+    {
+      "english": "You’re really improving, I can tell.",
+      "hebrew": "אתה משתפר ממש, רואים את זה.",
+      "transliteration": "Ata mistaper meš, ro’im et ze.",
+      "category": "Compliments",
+      "generated_at": "2026-12-25T17:42:25.347706"
+    },
+    {
+      "english": "That’s a great word choice.",
+      "hebrew": "איזו בחירה מעולה במילים.",
+      "transliteration": "Eize ba-chira meula be-milim.",
+      "category": "Compliments",
+      "generated_at": "2026-12-25T17:42:25.347726"
+    },
+    {
+      "english": "Good job, you got it right.",
+      "hebrew": "כל הכבוד, צדקת.",
+      "transliteration": "Kol hakavod, tzadakta.",
+      "category": "Compliments",
+      "generated_at": "2026-12-25T17:42:25.347727"
     }
   ],
-  "last_updated": "2026-12-25T12:04:58.924140"
+  "last_updated": "2026-12-25T17:42:25.347729"
 }
