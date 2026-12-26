@@ -29994,7 +29994,28 @@
       "transliteration": "Ani ataken, ve’achzor elecha.",
       "category": "Work",
       "generated_at": "2026-12-25T22:00:21.082374"
+    },
+    {
+      "english": "Breathe in, then go anyway.",
+      "hebrew": "תנשום רגע, ואז תמשיך בכל זאת.",
+      "transliteration": "T'eneshom rega, ve'az ta'mshiCH ba'chol zot.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T11:37:12.255985"
+    },
+    {
+      "english": "It’s scary, but I handle it.",
+      "hebrew": "מפחיד, אבל אני מסתדר.",
+      "transliteration": "MefChid, aval ani misteDER.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T11:37:12.255999"
+    },
+    {
+      "english": "Say it out loud, don’t hide.",
+      "hebrew": "תגיד את זה בקול, אל תתחבא.",
+      "transliteration": "Tagid et ze bekol, al titChabba.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T11:37:12.256003"
     }
   ],
-  "last_updated": "2026-12-25T22:00:21.082376"
+  "last_updated": "2026-12-26T11:37:12.256005"
 }
