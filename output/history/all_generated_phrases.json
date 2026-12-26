@@ -30036,7 +30036,28 @@
       "transliteration": "איזה כיף לראות אותך, מה שלומך?",
       "category": "Introductions",
       "generated_at": "2026-12-26T16:51:43.534321"
+    },
+    {
+      "english": "Help, I’m having trouble breathing.",
+      "hebrew": "עזרה, אני מתקשה לנשום.",
+      "transliteration": "Ezra, ani mitkateh lenashom.",
+      "category": "Emergency",
+      "generated_at": "2026-12-26T20:59:01.407343"
+    },
+    {
+      "english": "Please call emergency services for me.",
+      "hebrew": "בבקשה תתקשרו למד״א בשבילי.",
+      "transliteration": "Bevakasha titecharku le-MADA bishvili.",
+      "category": "Emergency",
+      "generated_at": "2026-12-26T20:59:01.407359"
+    },
+    {
+      "english": "Someone call an ambulance, please!",
+      "hebrew": "תזמינו אמבולנס, בבקשה!",
+      "transliteration": "Tazminu ambulanS, bevakasha!",
+      "category": "Emergency",
+      "generated_at": "2026-12-26T20:59:01.407360"
     }
   ],
-  "last_updated": "2026-12-26T16:51:43.534323"
+  "last_updated": "2026-12-26T20:59:01.407362"
 }
