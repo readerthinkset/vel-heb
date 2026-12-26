@@ -30015,7 +30015,28 @@
       "transliteration": "Tagid et ze bekol, al titChabba.",
       "category": "Courage",
       "generated_at": "2026-12-26T11:37:12.256003"
+    },
+    {
+      "english": "Hey! What’s new with you?",
+      "hebrew": "היי, מה חדש אצלך?",
+      "transliteration": "היי, מה חדש אצלך?",
+      "category": "Introductions",
+      "generated_at": "2026-12-26T16:51:43.534303"
+    },
+    {
+      "english": "Hi there, how’s your day going?",
+      "hebrew": "היי, איך הולך היום?",
+      "transliteration": "היי, איך הולך היום?",
+      "category": "Introductions",
+      "generated_at": "2026-12-26T16:51:43.534319"
+    },
+    {
+      "english": "Long time no see, how are you?",
+      "hebrew": "איזה כיף לראות אותך, מה שלומך?",
+      "transliteration": "איזה כיף לראות אותך, מה שלומך?",
+      "category": "Introductions",
+      "generated_at": "2026-12-26T16:51:43.534321"
     }
   ],
-  "last_updated": "2026-12-26T11:37:12.256005"
+  "last_updated": "2026-12-26T16:51:43.534323"
 }
