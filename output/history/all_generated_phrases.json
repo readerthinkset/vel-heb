@@ -30099,7 +30099,28 @@
       "transliteration": "Slikha, shakha'ti lehitkaser",
       "category": "Apologizing",
       "generated_at": "2026-12-27T17:23:04.329980"
+    },
+    {
+      "english": "I’m stronger than I feel today.",
+      "hebrew": "אני יותר חזק, ממה שאני מרגיש היום.",
+      "transliteration": "Ani yoter chazak, mima she-ani margish hayom.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T21:30:25.257566"
+    },
+    {
+      "english": "Take it slow, keep going anyway.",
+      "hebrew": "לאט לאט, אבל ממשיכים בכל זאת.",
+      "transliteration": "La’at la’at, aval memashichim bechol zot.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T21:30:25.257583"
+    },
+    {
+      "english": "Even on bad days, I try.",
+      "hebrew": "גם בימים קשים, אני מנסה.",
+      "transliteration": "Gam b’yamim kashim, ani mנסה.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T21:30:25.257587"
     }
   ],
-  "last_updated": "2026-12-27T17:23:04.329983"
+  "last_updated": "2026-12-27T21:30:25.257590"
 }
