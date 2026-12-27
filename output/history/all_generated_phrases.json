@@ -30078,7 +30078,28 @@
       "transliteration": "Iti ze beseder, pashut teḵshim",
       "category": "Inspiration",
       "generated_at": "2026-12-27T11:43:48.527773"
+    },
+    {
+      "english": "Sorry, I didn’t mean that.",
+      "hebrew": "סליחה, לא התכוונתי לזה.",
+      "transliteration": "Slikha, lo hitkavanti l'ze",
+      "category": "Apologizing",
+      "generated_at": "2026-12-27T17:23:04.329950"
+    },
+    {
+      "english": "Sorry, I was in a hurry.",
+      "hebrew": "סליחה, הייתי בלחץ.",
+      "transliteration": "Slikha, hayiti be'lahats",
+      "category": "Apologizing",
+      "generated_at": "2026-12-27T17:23:04.329964"
+    },
+    {
+      "english": "Sorry, I forgot to call you.",
+      "hebrew": "סליחה, שכחתי להתקשר.",
+      "transliteration": "Slikha, shakha'ti lehitkaser",
+      "category": "Apologizing",
+      "generated_at": "2026-12-27T17:23:04.329980"
     }
   ],
-  "last_updated": "2026-12-27T11:43:48.527775"
+  "last_updated": "2026-12-27T17:23:04.329983"
 }
