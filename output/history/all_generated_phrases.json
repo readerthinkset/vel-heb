@@ -30141,7 +30141,28 @@
       "transliteration": "Ha-salat ha-zeh klili, lo khaved.",
       "category": "Food",
       "generated_at": "2026-12-28T14:06:23.620478"
+    },
+    {
+      "english": "Great job, keep going.",
+      "hebrew": "כל הכבוד, תמשיך.",
+      "transliteration": "Kol hakavod, tamsikh",
+      "category": "Education",
+      "generated_at": "2026-12-28T21:29:54.288174"
+    },
+    {
+      "english": "Let’s practice, step by step.",
+      "hebrew": "בוא נתרגל, לאט לאט.",
+      "transliteration": "Bo neitralel, et et",
+      "category": "Education",
+      "generated_at": "2026-12-28T21:29:54.288191"
+    },
+    {
+      "english": "Focus on the meaning, not just words.",
+      "hebrew": "תתמקד במשמעות, לא רק במילים.",
+      "transliteration": "Titmaked bameshמעות, lo rak bemilim",
+      "category": "Education",
+      "generated_at": "2026-12-28T21:29:54.288193"
     }
   ],
-  "last_updated": "2026-12-28T14:06:23.620480"
+  "last_updated": "2026-12-28T21:29:54.288195"
 }
