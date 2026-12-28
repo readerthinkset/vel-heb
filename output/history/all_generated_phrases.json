@@ -30120,7 +30120,28 @@
       "transliteration": "Gam b’yamim kashim, ani mנסה.",
       "category": "Strength",
       "generated_at": "2026-12-27T21:30:25.257587"
+    },
+    {
+      "english": "It tastes smoky and comforting.",
+      "hebrew": "יש לזה טעם מעושן ומנחם.",
+      "transliteration": "Yesh la zeh taam me’ushan u-me’nachem.",
+      "category": "Food",
+      "generated_at": "2026-12-28T14:06:23.620463"
+    },
+    {
+      "english": "The sauce is tangy and bright.",
+      "hebrew": "הרוטב חמצמץ ודי תוסס.",
+      "transliteration": "Ha-rotav khametsmet u-di tosses.",
+      "category": "Food",
+      "generated_at": "2026-12-28T14:06:23.620476"
+    },
+    {
+      "english": "This salad is light, not heavy.",
+      "hebrew": "הסלט הזה קליל, לא כבד.",
+      "transliteration": "Ha-salat ha-zeh klili, lo khaved.",
+      "category": "Food",
+      "generated_at": "2026-12-28T14:06:23.620478"
     }
   ],
-  "last_updated": "2026-12-27T21:30:25.257590"
+  "last_updated": "2026-12-28T14:06:23.620480"
 }
