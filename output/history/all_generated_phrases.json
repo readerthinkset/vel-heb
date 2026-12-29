@@ -30183,7 +30183,28 @@
       "transliteration": "Ani nifgash im misho besheva.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-29T01:11:40.585593"
+    },
+    {
+      "english": "My grandmother tells stories at night.",
+      "hebrew": "הסבתא שלי מספרת סיפורים בלילה.",
+      "transliteration": "Hasabta sheli mesaperet sipurim balayla",
+      "category": "Family Terms",
+      "generated_at": "2026-12-29T13:27:58.954862"
+    },
+    {
+      "english": "My grandpa always remembers my birthday.",
+      "hebrew": "הסבא שלי תמיד זוכר את היומולדת שלי.",
+      "transliteration": "Hasaba sheli tamid zokher et hayomuoledet sheli",
+      "category": "Family Terms",
+      "generated_at": "2026-12-29T13:27:58.954876"
+    },
+    {
+      "english": "My aunt checks in on me.",
+      "hebrew": "הדודה שלי בודקת מה שלומי.",
+      "transliteration": "Hadoda sheli bodeket ma shlomi",
+      "category": "Family Terms",
+      "generated_at": "2026-12-29T13:27:58.954878"
     }
   ],
-  "last_updated": "2026-12-29T01:11:40.585595"
+  "last_updated": "2026-12-29T13:27:58.954881"
 }
