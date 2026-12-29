@@ -30162,7 +30162,28 @@
       "transliteration": "Titmaked bameshמעות, lo rak bemilim",
       "category": "Education",
       "generated_at": "2026-12-28T21:29:54.288193"
+    },
+    {
+      "english": "Excuse me, where is the pharmacy?",
+      "hebrew": "סליחה, איפה בית המרקחת?",
+      "transliteration": "Sliha, eifo beit haMirkahat?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T01:11:40.585576"
+    },
+    {
+      "english": "Can you show me on the map?",
+      "hebrew": "אפשר להראות לי במפה?",
+      "transliteration": "Efshar leha'rot li ba'mapa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T01:11:40.585591"
+    },
+    {
+      "english": "I’m meeting someone at seven.",
+      "hebrew": "אני נפגש עם מישהו בשבע.",
+      "transliteration": "Ani nifgash im misho besheva.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T01:11:40.585593"
     }
   ],
-  "last_updated": "2026-12-28T21:29:54.288195"
+  "last_updated": "2026-12-29T01:11:40.585595"
 }
