@@ -30225,7 +30225,28 @@
       "transliteration": "Ze beseder lenuach, ktsat.",
       "category": "Positive Life",
       "generated_at": "2026-12-29T18:48:42.496704"
+    },
+    {
+      "english": "Great job, keep going, no pressure.",
+      "hebrew": "כל הכבוד, תמשיך, בלי לחץ.",
+      "transliteration": "Kol hakavod, tamshech, bli lachatz.",
+      "category": "Success",
+      "generated_at": "2026-12-29T22:45:45.187505"
+    },
+    {
+      "english": "Good, say it one more time.",
+      "hebrew": "יפה, תגיד את זה עוד פעם.",
+      "transliteration": "Yafe, tagid et ze od paam.",
+      "category": "Success",
+      "generated_at": "2026-12-29T22:45:45.187518"
+    },
+    {
+      "english": "Nice, you're doing really well today.",
+      "hebrew": "ממש יפה, הולך לך ממש טוב היום.",
+      "transliteration": "Mamesh yafe, holech lecha mamesh tov hayom.",
+      "category": "Success",
+      "generated_at": "2026-12-29T22:45:45.187520"
     }
   ],
-  "last_updated": "2026-12-29T18:48:42.496705"
+  "last_updated": "2026-12-29T22:45:45.187522"
 }
