@@ -30267,7 +30267,28 @@
       "transliteration": "Estor, tinashem, vetatchil shuv",
       "category": "Directions",
       "generated_at": "2026-12-30T12:44:49.922814"
+    },
+    {
+      "english": "The sun warms my shoulders, slowly.",
+      "hebrew": "השמש מחממת לי את הכתפיים לאט.",
+      "transliteration": "HaShmesh mechammet li et haKetafayim la-ט.",
+      "category": "Nature",
+      "generated_at": "2026-12-30T18:26:33.675259"
+    },
+    {
+      "english": "A squirrel darts across the yard.",
+      "hebrew": "סנאי קופץ מהר על החצר.",
+      "transliteration": "SNAI kofets mehar al haChatser.",
+      "category": "Nature",
+      "generated_at": "2026-12-30T18:26:33.675271"
+    },
+    {
+      "english": "The wind moves the leaves overhead.",
+      "hebrew": "הרוח מזיזה את העלים מעליי.",
+      "transliteration": "HaRuach mezyza et haAlim me-alay.",
+      "category": "Nature",
+      "generated_at": "2026-12-30T18:26:33.675273"
     }
   ],
-  "last_updated": "2026-12-30T12:44:49.922816"
+  "last_updated": "2026-12-30T18:26:33.675279"
 }
