@@ -30246,7 +30246,28 @@
       "transliteration": "Mamesh yafe, holech lecha mamesh tov hayom.",
       "category": "Success",
       "generated_at": "2026-12-29T22:45:45.187520"
+    },
+    {
+      "english": "Try saying it once more.",
+      "hebrew": "תנסה להגיד עוד פעם.",
+      "transliteration": "Tanseh lehagid od paam",
+      "category": "Directions",
+      "generated_at": "2026-12-30T12:44:49.922798"
+    },
+    {
+      "english": "Say it slowly, then normal.",
+      "hebrew": "תגיד לאט, ואז רגיל.",
+      "transliteration": "Tagid la’at, a’az regular",
+      "category": "Directions",
+      "generated_at": "2026-12-30T12:44:49.922809"
+    },
+    {
+      "english": "Stop, breathe, and start again.",
+      "hebrew": "עצור, תנשום, ותתחיל שוב.",
+      "transliteration": "Estor, tinashem, vetatchil shuv",
+      "category": "Directions",
+      "generated_at": "2026-12-30T12:44:49.922814"
     }
   ],
-  "last_updated": "2026-12-29T22:45:45.187522"
+  "last_updated": "2026-12-30T12:44:49.922816"
 }
