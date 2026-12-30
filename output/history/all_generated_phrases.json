@@ -30288,7 +30288,28 @@
       "transliteration": "HaRuach mezyza et haAlim me-alay.",
       "category": "Nature",
       "generated_at": "2026-12-30T18:26:33.675273"
+    },
+    {
+      "english": "I open my eyes, slowly.",
+      "hebrew": "אני פותח עיניים לאט.",
+      "transliteration": "Ani poteach einayim la'at.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T22:49:33.031419"
+    },
+    {
+      "english": "I check the time on my phone.",
+      "hebrew": "אני בודק את השעה בטלפון.",
+      "transliteration": "Ani bodek et ha-sha'a ba-telefon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T22:49:33.031432"
+    },
+    {
+      "english": "I sit up and rub my eyes.",
+      "hebrew": "אני מתיישב ומשפשף את העיניים.",
+      "transliteration": "Ani mityasev u-mishashef et ha-einayim.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T22:49:33.031434"
     }
   ],
-  "last_updated": "2026-12-30T18:26:33.675279"
+  "last_updated": "2026-12-30T22:49:33.031436"
 }
