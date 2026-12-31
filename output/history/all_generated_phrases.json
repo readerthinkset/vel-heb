@@ -30330,7 +30330,28 @@
       "transliteration": "Asita mashehu hafi le-achshav?",
       "category": "Small Talk",
       "generated_at": "2026-12-31T12:59:55.015555"
+    },
+    {
+      "english": "Bass arrives, the room wakes up.",
+      "hebrew": "הבס נכנס, והחדר מתעורר.",
+      "transliteration": "Ha-bas nichnas, ve-ha-khader mitor'er",
+      "category": "Music",
+      "generated_at": "2026-12-31T18:41:54.152365"
+    },
+    {
+      "english": "Now the drums kick in, strong.",
+      "hebrew": "עכשיו התופים נכנסים, חזק.",
+      "transliteration": "Akhshav ha-tufim nichnasim, khazak",
+      "category": "Music",
+      "generated_at": "2026-12-31T18:41:54.152379"
+    },
+    {
+      "english": "Listen, the melody pulls you in.",
+      "hebrew": "תקשיב, המלודיה מושכת אותך.",
+      "transliteration": "Teqshiv, ha-melodiya mosheket otkha",
+      "category": "Music",
+      "generated_at": "2026-12-31T18:41:54.152381"
     }
   ],
-  "last_updated": "2026-12-31T12:59:55.015557"
+  "last_updated": "2026-12-31T18:41:54.152382"
 }
