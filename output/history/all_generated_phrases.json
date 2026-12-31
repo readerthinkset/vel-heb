@@ -30309,7 +30309,28 @@
       "transliteration": "Ani mityasev u-mishashef et ha-einayim.",
       "category": "Daily Routine",
       "generated_at": "2026-12-30T22:49:33.031434"
+    },
+    {
+      "english": "Great to see you, what’s new?",
+      "hebrew": "איזה כיף לראות אותך, מה חדש?",
+      "transliteration": "Eize kif le-harot otcha, ma hadash?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-31T12:59:55.015539"
+    },
+    {
+      "english": "Pretty busy lately, are you?",
+      "hebrew": "היה לי לאחרונה מלא דברים, אתה?",
+      "transliteration": "Hayah li le-achshav mila devarim, ata?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-31T12:59:55.015552"
+    },
+    {
+      "english": "Have you been doing anything fun?",
+      "hebrew": "עשית משהו כיפי לאחרונה?",
+      "transliteration": "Asita mashehu hafi le-achshav?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-31T12:59:55.015555"
     }
   ],
-  "last_updated": "2026-12-30T22:49:33.031436"
+  "last_updated": "2026-12-31T12:59:55.015557"
 }
