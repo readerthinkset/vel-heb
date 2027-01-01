@@ -30393,7 +30393,28 @@
       "transliteration": "Ten la-ze lehitayeshév, ve-az tachelít.",
       "category": "Patience",
       "generated_at": "2027-01-01T13:32:55.296650"
+    },
+    {
+      "english": "Speak slowly, then keep going.",
+      "hebrew": "תדבר לאט, ואז תמשיך.",
+      "transliteration": "Tadaber la-At, ve-az ta-mishakh",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:52:14.415869"
+    },
+    {
+      "english": "Make a little mistake, it's okay.",
+      "hebrew": "תעשה טעות קטנה, זה בסדר.",
+      "transliteration": "Ta-ase te-ut kton-a, ze beseder",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:52:14.415881"
+    },
+    {
+      "english": "Use it today, even if awkward.",
+      "hebrew": "תשתמש בזה היום, גם אם מוזר.",
+      "transliteration": "Tishtamesh ba-ze ha-yom, gam im muz-a",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:52:14.415885"
     }
   ],
-  "last_updated": "2027-01-01T13:32:55.296652"
+  "last_updated": "2027-01-01T18:52:14.415887"
 }
