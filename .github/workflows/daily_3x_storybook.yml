@@ -2,9 +2,7 @@ name: Velocity Hebrew - Storybook Publish
 
 on:
   schedule:
-    - cron: '10 5 * * *'
     - cron: '15 11 * * *'
-    - cron: '20 17 * * *'
   workflow_dispatch:
     inputs:
       category:
