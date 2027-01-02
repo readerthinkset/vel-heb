@@ -57,24 +57,23 @@ def get_authenticated_service():
 def generate_video_metadata(category: str, num_phrases: int, phrases: list = None):
     import config
 
-    lang = config.LANGUAGE["name"]
-    label = "Mandarin" if lang == "Chinese" else lang
     brand = config.BRAND
     handle = config.HANDLE
 
     title_variants = [
-        f"{num_phrases} {label} Phrases for {category} (Sound Natural)",
-        f"Can You Say These {num_phrases} {label} Phrases?",
-        f"{num_phrases} {label} Phrases Locals Actually Use",
+        f"Learn Hebrew: {num_phrases} {category} Phrases You'll Actually Use",
+        f"Can You Say These {num_phrases} Hebrew Phrases? ({category})",
+        f"{num_phrases} Hebrew Phrases for {category} | Speak Hebrew Naturally",
     ]
     title = title_variants[(len(category) + num_phrases) % len(title_variants)]
+    if len(title) > 100:
+        title = title[:97].rstrip() + "..."
 
     description_lines = [
-        f"Can you say these {num_phrases} {label} phrases?",
+        f"Learn {num_phrases} practical Modern Hebrew phrases for {category} with English meaning & pronunciation!",
+        f"Full Hebrew lessons, guides & tools: https://velocityhebrew.com/ (blog: https://velocityhebrew.com/blog/)",
         "",
-        f"Today's topic: {category}",
-        "",
-        f"Listen, repeat, and use one today. {brand}",
+        f"Listen, repeat out loud, and practice everyday Hebrew with {brand}.",
         "",
     ]
 
@@ -88,43 +87,30 @@ def generate_video_metadata(category: str, num_phrases: int, phrases: list = Non
             description_lines.append("")
 
     description_lines.extend([
-        "Which phrase are you trying first? Comment below.",
-        f"Follow {handle} for daily {label} lessons.",
+        "Which Hebrew phrase are you trying first? Comment below!",
+        f"Subscribe to {handle} for daily Hebrew lessons, podcasts & Shorts.",
+        "Website: https://velocityhebrew.com/",
         "",
-        " ".join(config.HASHTAGS[:8]),
-        f"#Shorts #Learn{label.replace(' ', '')} #{category.replace(' ', '')}",
+        "#LearnHebrew #HebrewPhrases #SpeakHebrew #HebrewForBeginners #Shorts",
+        " ".join(config.HASHTAGS[:6]),
     ])
     description = "\n".join(description_lines)
 
-    extra = {
-        "Chinese": ["mandarin", "hsk", "chinese phrases", "learn mandarin", "mandarin chinese"],
-        "Japanese": ["japanese phrases", "jlpt", "learn japanese", "japanese shorts"],
-        "Korean": ["korean phrases", "topik", "learn korean", "korean shorts"],
-        "German": ["german phrases", "learn german", "german shorts", "deutsch lernen"],
-        "Russian": ["russian phrases", "learn russian", "russian shorts"],
-        "Spanish": ["spanish phrases", "learn spanish", "spanish shorts"],
-        "French": ["french phrases", "learn french", "french shorts", "fle"],
-        "Hebrew": ["hebrew phrases", "learn hebrew", "hebrew shorts"],
-        "Dutch": ["dutch phrases", "learn dutch", "dutch shorts", "nederlands"],
-        "Portuguese": ["portuguese phrases", "learn portuguese", "portuguese shorts"],
-        "Greek": ["greek phrases", "learn greek", "greek shorts"],
-        "Arabic": ["arabic phrases", "learn arabic", "arabic shorts", "msa"],
-    }.get(lang, [])
-
     tags = [
-        f"learn {label.lower()}",
-        f"{label.lower()} lessons",
-        f"{label.lower()} for beginners",
-        f"{label.lower()} phrases",
-        f"{label.lower()} shorts",
-        "language learning",
-        "language shorts",
-        f"speak {label.lower()}",
+        "learn hebrew",
+        "hebrew phrases",
+        "hebrew shorts",
+        "hebrew lessons",
+        "hebrew for beginners",
+        "modern hebrew",
+        "speak hebrew",
+        "hebrew pronunciation",
+        "hebrew vocabulary",
+        "daily hebrew",
         category.lower(),
-        "education",
-        f"daily {label.lower()}",
-        brand.lower(),
-    ] + extra
+        "velocity hebrew",
+        "language learning",
+    ]
     tags = list(dict.fromkeys(tags))
     return title, description, tags
 
