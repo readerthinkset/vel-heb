@@ -150,8 +150,14 @@ jobs:
       - name: Validate reel
         run: python validate.py
 
-      - name: Publish to all platforms
-        run: python upload_all_platforms.py --platforms facebook,instagram,youtube,vk,telegram,twitter,threads,tiktok --require youtube
+      - name: Publish to platforms (FB/IG paused until 2027-01-11 UTC)
+        run: |
+          if [ "$(date -u +%Y%m%d)" -lt "20270111" ]; then
+            echo "Meta/FB/IG paused until 2027-01-11 UTC (restriction cooldown) - publishing to YouTube only."
+            python upload_all_platforms.py --platforms youtube --require youtube
+          else
+            python upload_all_platforms.py --platforms facebook,instagram,youtube,vk,telegram,twitter,threads,tiktok --require youtube
+          fi
 
       - name: Upload video artifact
         uses: actions/upload-artifact@v4
