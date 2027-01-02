@@ -30435,7 +30435,28 @@
       "transliteration": "Gam im taiti, ze imon.",
       "category": "Confidence",
       "generated_at": "2027-01-01T22:48:49.537778"
+    },
+    {
+      "english": "I’m really grateful for your help today.",
+      "hebrew": "באמת תודה על העזרה שלך היום.",
+      "transliteration": "Be'emet toda al ha'ezra shelcha hayom.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-02T17:24:22.943784"
+    },
+    {
+      "english": "You made my day easier, thank you.",
+      "hebrew": "עזרת לי, ועשית את היום קל יותר.",
+      "transliteration": "Ezarta li, ve'asita et hayom kal yoter.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-02T17:24:22.943801"
+    },
+    {
+      "english": "Thank you for listening, it helped.",
+      "hebrew": "תודה שהקשבת, זה ממש עזר.",
+      "transliteration": "Toda sheheksavta, ze ma'ash ev ez.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-02T17:24:22.943803"
     }
   ],
-  "last_updated": "2027-01-01T22:48:49.537781"
+  "last_updated": "2027-01-02T17:24:22.943804"
 }
